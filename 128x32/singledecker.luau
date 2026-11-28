@@ -502,13 +502,15 @@ while wait() do
 		wait(4)
 
 		elseif script.Parent.Model.Rt.R.Num.Text == "B1Y" then
-		show("rbxassetid://114718906246740","rbxassetid://126798930142924","rbxassetid://97821441322668")
+		show("rbxassetid://110823203031503","rbxassetid://70852367069345","rbxassetid://97821441322668")
 		wait(4)
-		show("rbxassetid://129798285985363","rbxassetid://81773188496086","rbxassetid://97821441322668")
+		show("rbxassetid://107963269476870","rbxassetid://97741581126020","rbxassetid://97821441322668")
 		wait(4)
 
 		elseif script.Parent.Model.Rt.R.Num.Text == "B1Z" then
 		show("rbxassetid://83146594907161","rbxassetid://74165048448556","rbxassetid://97821441322668")
+		wait(4)
+		show("rbxassetid://107963269476870","rbxassetid://97741581126020","rbxassetid://97821441322668")
 		wait(4)
 
 		elseif script.Parent.Model.Rt.R.Num.Text == "B3Y" then
