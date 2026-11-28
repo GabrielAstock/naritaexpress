@@ -829,24 +829,24 @@
         "total": 3,
         "fare": "5.8"
       },
-  {
-    "rt": "99",
-    "chi": "此路線尚未投入服務",
-    "eng": "This route is not available yet",
-    "dir": true,
-    "term": 1,
-    "total": 1,
-    "fare": "0.0"
-  },
-  {
-    "rt": "99",
-    "chi": "此路線尚未投入服務",
-    "eng": "This route is not available yet",
-    "dir": false,
-    "term": 1,
-    "total": 1,
-    "fare": "0.0"
-  },
+{
+        "rt": "99",
+        "chi": "此路線尚未投入服務",
+        "eng": "This route is not available yet",
+        "dir": true,
+        "term": 1,
+        "total": 1,
+        "fare": "0.0"
+      },
+      {
+        "rt": "99",
+        "chi": "此路線尚未投入服務",
+        "eng": "This route is not available yet",
+        "dir": false,
+        "term": 1,
+        "total": 1,
+        "fare": "0.0"
+      },
   {
     "rt": "N98",
     "chi": "中環德政圍",
@@ -974,3 +974,4 @@
     "fare": "0.0"
   }
 ]
+}
