@@ -1,975 +1,987 @@
-{
-  "routeList": [
-    "",
-    "91",
-    "91A",
-    "91B",
-    "92",
-    "92P",
-    "93",
-    "93A",
-    "93C",
-    "94",
-    "94C",
-    "94X",
-    "96",
-    "96A",
-    "96B",
-    "96E",
-    "96P",
-    "96X",
-    "98",
-    "98A",
-    "98B",
-    "98D",
-    "98F",
-    "98X",
-    "99",
-    "N93",
-    "N94",
-    "N96",
-    "N98",
-    "S1",
-    "S2",
-    "S3",
-    "B1",
-    "B3"
-  ],
-  "routeTables": [
-    {
-      "routes": [
-    "",
-    "91",
-    "91A",
-    "91B",
-    "92",
-    "92P",
-    "93",
-    "93A",
-    "93C",
-    "94",
-    "94C",
-    "94X",
-    "96",
-    "96A",
-    "96B",
-    "96E",
-    "96P",
-    "96X",
-    "98",
-    "98A",
-    "98B",
-    "98D",
-    "98F",
-    "98X",
-    "99",
-    "N93",
-    "N94",
-    "N96",
-    "N98",
-    "S1",
-    "S2",
-    "S3",
-    "B1",
-    "B3"
-      ],
-      "text": [
-        "(NEX)",
-        "連城交通",
-        "NEXTRANSIT"
-      ]
-    }
-  ],
-  "routesData": [
-    {
-      "rt": "",
-      "chi": "",
-      "eng": "",
-      "dir": false,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-    {
-      "rt": "91",
-      "chi": "此路線尚未投入服務",
-"eng": "This route is not available yet",
-      "dir": true,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-        {
-      "rt": "91",
-      "chi": "此路線尚未投入服務",
-"eng": "This route is not available yet",
-      "dir": false,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-    {
-      "rt": "91A",
-      "chi": "此路線尚未投入服務",
-"eng": "This route is not available yet",
-      "dir": true,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-        {
-      "rt": "91A",
-      "chi": "此路線尚未投入服務",
-"eng": "This route is not available yet",
-      "dir": false,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-    {
-      "rt": "91B",
-      "chi": "此路線尚未投入服務",
-"eng": "This route is not available yet",
-      "dir": true,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-        {
-      "rt": "91B",
-      "chi": "此路線尚未投入服務",
-"eng": "This route is not available yet",
-      "dir": false,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-    {
-      "rt": "92",
-      "chi": "此路線尚未投入服務",
-"eng": "This route is not available yet",
-      "dir": true,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-        {
-      "rt": "92",
-      "chi": "此路線尚未投入服務",
-"eng": "This route is not available yet",
-      "dir": false,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-    {
-      "rt": "92P",
-      "chi": "此路線尚未投入服務",
-"eng": "This route is not available yet",
-      "dir": true,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-        {
-      "rt": "92P",
-      "chi": "此路線尚未投入服務",
-"eng": "This route is not available yet",
-      "dir": false,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-    {
-      "rt": "93",
-      "chi": "恆航總部",
-      "eng": "HanwickAir HQ",
-      "dir": true,
-      "term": 1,
-      "total": 1,
-      "fare": "4.3"
-    },
-    {
-      "rt": "93",
-      "chi": "南岸",
-      "eng": "La Terrazza",
-      "dir": false,
-      "term": 1,
-      "total": 1,
-      "fare": "4.3"
-    },
-    {
-      "rt": "93A",
-      "chi": "科創城二期",
-      "eng": "Innocity Phrase 2",
-      "dir": true,
-      "term": 1,
-      "total": 2,
-      "fare": "4.3"
-    },
-    {
-      "rt": "93A",
-      "chi": "科創城二期",
-      "eng": "Innocity Phrase 2",
-      "dir": true,
-      "term": 2,
-      "total": 2,
-      "fare": "2.7"
-    },
-    {
-      "rt": "93A",
-      "chi": "中環西醫院",
-      "eng": "Central West Hospital",
-      "dir": false,
-      "term": 1,
-      "total": 1,
-      "fare": "4.3"
-    },
-    {
-      "rt": "93C",
-      "chi": "此路線尚未投入服務",
-"eng": "This route is not available yet",
-      "dir": true,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-    {
-      "rt": "93C",
-      "chi": "此路線尚未投入服務",
-"eng": "This route is not available yet",
-      "dir": false,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-    {
-      "rt": "N93",
-      "chi": "此路線尚未投入服務",
-"eng": "This route is not available yet",
-      "dir": true,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-    {
-      "rt": "N93",
-      "chi": "此路線尚未投入服務",
-"eng": "This route is not available yet",
-      "dir": false,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-    {
-      "rt": "94",
-      "chi": "中環西醫院",
-      "eng": "Central West Hospital",
-      "dir": true,
-      "term": 1,
-      "total": 1,
-      "fare": "4.3"
-    },
-    {
-      "rt": "94",
-      "chi": "外港碼頭",
-      "eng": "International Ferry Terminal",
-      "dir": false,
-      "term": 1,
-      "total": 1,
-      "fare": "4.3"
-    },
-    {
-      "rt": "94C",
-      "chi": "聖佐治前地",
-      "eng": "St. George's Square",
-      "dir": true,
-      "term": 1,
-      "total": 1,
-      "fare": "4.3"
-    },
-    {
-      "rt": "94C",
-      "chi": "機場後勤區",
-      "eng": "Airport Logistics Area",
-      "dir": false,
-      "term": 1,
-      "total": 1,
-      "fare": "5.8"
-    },
-    {
-      "rt": "94X",
-      "chi": "北嶺",
-      "eng": "Pak Leng",
-      "dir": true,
-      "term": 1,
-      "total": 1,
-      "fare": "5.8"
-    },
-    {
-      "rt": "94X",
-      "chi": "聖佐治前地",
-      "eng": "St. George's Square",
-      "dir": false,
-      "term": 1,
-      "total": 1,
-      "fare": "4.7"
-    },
-    {
-      "rt": "N94",
-      "chi": "中環西醫院",
-      "eng": "Central West Hospital",
-      "dir": true,
-      "term": 1,
-      "total": 1,
-      "fare": "5.8"
-    },
-    {
-      "rt": "N94",
-      "chi": "外港碼頭",
-      "eng": "International Ferry Terminal",
-      "dir": false,
-      "term": 1,
-      "total": 1,
-      "fare": "5.8"
-    },
-    {
-      "rt": "96",
-      "chi": "翔宏西城點",
-      "eng": "Cheung Wang West Hub",
-      "dir": true,
-      "term": 1,
-      "total": 2,
-      "fare": "12.4"
-    },
-    {
-      "rt": "96",
-      "chi": "翔宏西城點",
-      "eng": "Cheung Wang West Hub",
-      "dir": true,
-      "term": 2,
-      "total": 2,
-      "fare": "5.0"
-    },
-    {
-      "rt": "96",
-      "chi": "外港碼頭",
-      "eng": "International Ferry Terminal",
-      "dir": false,
-      "term": 1,
-      "total": 2,
-      "fare": "12.4"
-    },
-    {
-      "rt": "96",
-      "chi": "外港碼頭",
-      "eng": "International Ferry Terminal",
-      "dir": false,
-      "term": 2,
-      "total": 2,
-      "fare": "5.0"
-    },
-    {
-      "rt": "96A",
-      "chi": "恆域站",
-      "eng": "Hanwick TRR",
-      "dir": true,
-      "term": 1,
-      "total": 2,
-      "fare": "14.0"
-    },
-    {
-      "rt": "96A",
-      "chi": "恆域站",
-      "eng": "Hanwick TRR",
-      "dir": true,
-      "term": 2,
-      "total": 2,
-      "fare": "5.0"
-    },
-    {
-      "rt": "96A",
-      "chi": "中環西醫院",
-      "eng": "Central West Hospital",
-      "dir": false,
-      "term": 1,
-      "total": 2,
-      "fare": "14.0"
-    },
-    {
-      "rt": "96A",
-      "chi": "中環西醫院",
-      "eng": "Central West Hospital",
-      "dir": false,
-      "term": 2,
-      "total": 2,
-      "fare": "5.0"
-    },
-    {
-      "rt": "96B",
-      "chi": "船塢里",
-      "eng": "Shipyard Lane",
-      "dir": true,
-      "term": 1,
-      "total": 2,
-      "fare": "14.0"
-    },
-    {
-      "rt": "96B",
-      "chi": "船塢里",
-      "eng": "Shipyard Lane",
-      "dir": true,
-      "term": 2,
-      "total": 2,
-      "fare": "5.0"
-    },
-    {
-      "rt": "96B",
-      "chi": "外港碼頭",
-      "eng": "International Ferry Terminal",
-      "dir": false,
-      "term": 1,
-      "total": 3,
-      "fare": "14.0"
-    },
-    {
-      "rt": "96B",
-      "chi": "外港碼頭",
-      "eng": "International Ferry Terminal",
-      "dir": false,
-      "term": 2,
-      "total": 3,
-      "fare": "5.0"
-    },
-    {
-      "rt": "96B",
-      "chi": "外港碼頭",
-      "eng": "International Ferry Terminal",
-      "dir": false,
-      "term": 3,
-      "total": 3,
-      "fare": "2.7"
-    },
-    {
-      "rt": "96E",
-      "chi": "渡船角碼頭",
-      "eng": "Ferry Point Pier",
-      "dir": false,
-      "term": 1,
-      "total": 2,
-      "fare": "14.0"
-    },
-    {
-      "rt": "96E",
-      "chi": "渡船角碼頭",
-      "eng": "Ferry Point Pier",
-      "dir": false,
-      "term": 2,
-      "total": 2,
-      "fare": "5.0"
-    },
-    {
-      "rt": "96E",
-      "chi": "外港碼頭",
-      "eng": "International Ferry Terminal",
-      "dir": true,
-      "term": 1,
-      "total": 2,
-      "fare": "14.0"
-    },
-    {
-      "rt": "96E",
-      "chi": "外港碼頭",
-      "eng": "International Ferry Terminal",
-      "dir": true,
-      "term": 2,
-      "total": 2,
-      "fare": "5.0"
-    },
-    {
-      "rt": "96P",
-      "chi": "翔宏西域點",
-      "eng": "Cheung Wang West Hub",
-      "dir": true,
-      "term": 1,
-      "total": 2,
-      "fare": "12.4"
-    },
-    {
-      "rt": "96P",
-      "chi": "翔宏西域點",
-      "eng": "Cheung Wang West Hub",
-      "dir": true,
-      "term": 2,
-      "total": 2,
-      "fare": "5.0"
-    },
-    {
-      "rt": "96P",
-      "chi": "中環西港城",
-      "eng": "Central Western Market",
-      "dir": false,
-      "term": 1,
-      "total": 2,
-      "fare": "12.4"
-    },
-    {
-      "rt": "96P",
-      "chi": "中環西港城",
-      "eng": "Central Western Market",
-      "dir": false,
-      "term": 2,
-      "total": 2,
-      "fare": "5.0"
-    },
-    {
-      "rt": "96X",
-      "chi": "恆域站",
-      "eng": "Hanwick TRR",
-      "dir": true,
-      "term": 1,
-      "total": 2,
-      "fare": "14.0"
-    },
-    {
-      "rt": "96X",
-      "chi": "恆域站",
-      "eng": "Hanwick TRR",
-      "dir": true,
-      "term": 2,
-      "total": 2,
-      "fare": "5.0"
-    },
-    {
-      "rt": "96X",
-      "chi": "中環西港城",
-      "eng": "Central Western Market",
-      "dir": false,
-      "term": 1,
-      "total": 2,
-      "fare": "14.0"
-    },
-    {
-      "rt": "96X",
-      "chi": "中環西港城",
-      "eng": "Central Western Market",
-      "dir": false,
-      "term": 2,
-      "total": 2,
-      "fare": "5.0"
-    },
-    {
-      "rt": "N96",
-      "chi": "逸華邨",
-      "eng": "Yat Wah Estate",
-      "dir": true,
-      "term": 1,
-      "total": 3,
-      "fare": "23.9"
-    },
-    {
-      "rt": "N96",
-      "chi": "逸華邨",
-      "eng": "Yat Wah Estate",
-      "dir": true,
-      "term": 2,
-      "total": 3,
-      "fare": "7.3"
-    },
-    {
-      "rt": "N96",
-      "chi": "逸華邨",
-      "eng": "Yat Wah Estate",
-      "dir": true,
-      "term": 3,
-      "total": 3,
-      "fare": "5.8"
-    },
-    {
-      "rt": "N96",
-      "chi": "外港碼頭",
-      "eng": "International Ferry Terminal",
-      "dir": false,
-      "term": 1,
-      "total": 2,
-      "fare": "23.9"
-    },
-    {
-      "rt": "N96",
-      "chi": "外港碼頭",
-      "eng": "International Ferry Terminal",
-      "dir": false,
-      "term": 2,
-      "total": 2,
-      "fare": "5.8"
-    },
-    {
-      "rt": "98",
-      "chi": "文華邨",
-      "eng": "Man Wah Estate",
-      "dir": true,
-      "term": 1,
-      "total": 2,
-      "fare": "6.8"
-    },
-    {
-      "rt": "98",
-      "chi": "文華邨",
-      "eng": "Man Wah Estate",
-      "dir": true,
-      "term": 2,
-      "total": 2,
-      "fare": "5.0"
-    },
-    {
-      "rt": "98",
-      "chi": "中環西港城",
-      "eng": "Central Western Market",
-      "dir": false,
-      "term": 1,
-      "total": 2,
-      "fare": "6.8"
-    },
-    {
-      "rt": "98",
-      "chi": "中環西港城",
-      "eng": "Central Western Market",
-      "dir": false,
-      "term": 2,
-      "total": 2,
-      "fare": "5.0"
-    },
-    {
-      "rt": "98A",
-      "chi": "文華邨",
-      "eng": "Man Wah Estate",
-      "dir": true,
-      "term": 1,
-      "total": 2,
-      "fare": "6.2"
-    },
-    {
-      "rt": "98A",
-      "chi": "文華邨",
-      "eng": "Man Wah Estate",
-      "dir": true,
-      "term": 2,
-      "total": 2,
-      "fare": "5.0"
-    },
-    {
-      "rt": "98A",
-      "chi": "中環西醫院",
-      "eng": "Central West Hospital",
-      "dir": false,
-      "term": 1,
-      "total": 2,
-      "fare": "6.2"
-    },
-    {
-      "rt": "98A",
-      "chi": "中環西醫院",
-      "eng": "Central West Hospital",
-      "dir": false,
-      "term": 2,
-      "total": 2,
-      "fare": "5.0"
-    },
-    {
-      "rt": "98B",
-      "chi": "南山邨",
-      "eng": "Nam Shan Estate",
-      "dir": true,
-      "term": 1,
-      "total": 2,
-      "fare": "6.8"
-    },
-    {
-      "rt": "98B",
-      "chi": "南山邨",
-      "eng": "Nam Shan Estate",
-      "dir": true,
-      "term": 2,
-      "total": 2,
-      "fare": "5.0"
-    },
-    {
-      "rt": "98B",
-      "chi": "外港碼頭",
-      "eng": "International Ferry Terminal",
-      "dir": false,
-      "term": 1,
-      "total": 2,
-      "fare": "6.8"
-    },
-    {
-      "rt": "98B",
-      "chi": "外港碼頭",
-      "eng": "International Ferry Terminal",
-      "dir": false,
-      "term": 2,
-      "total": 2,
-      "fare": "4.3"
-    },
-    {
-      "rt": "98D",
-      "chi": "南山邨",
-      "eng": "Nam Shan Estate",
-      "dir": true,
-      "term": 1,
-      "total": 2,
-      "fare": "6.8"
-    },
-    {
-      "rt": "98D",
-      "chi": "南山邨",
-      "eng": "Nam Shan Estate",
-      "dir": true,
-      "term": 2,
-      "total": 2,
-      "fare": "4.3"
-    },
-    {
-      "rt": "98D",
-      "chi": "皇家布倫東大學",
-      "eng": "Royal Brendon University",
-      "dir": false,
-      "term": 1,
-      "total": 2,
-      "fare": "6.8"
-    },
-    {
-      "rt": "98D",
-      "chi": "皇家布倫東大學",
-      "eng": "Royal Brendon University",
-      "dir": false,
-      "term": 2,
-      "total": 2,
-      "fare": "5.0"
-    },
-    {
-      "rt": "98F",
-      "chi": "中環博覽館",
-      "eng": "Central Expo",
-      "dir": true,
-      "term": 1,
-      "total": 2,
-      "fare": "6.8"
-    },
-    {
-      "rt": "98F",
-      "chi": "中環博覽館",
-      "eng": "Central Expo",
-      "dir": true,
-      "term": 2,
-      "total": 2,
-      "fare": "5.0"
-    },
-    {
-      "rt": "98F",
-      "chi": "海盛邨",
-      "eng": "Hoi Shing Estate",
-      "dir": false,
-      "term": 1,
-      "total": 2,
-      "fare": "6.8"
-    },
-    {
-      "rt": "98F",
-      "chi": "海盛邨",
-      "eng": "Hoi Shing Estate",
-      "dir": false,
-      "term": 2,
-      "total": 2,
-      "fare": "5.0"
-    },
-    {
-      "rt": "98X",
-      "chi": "澄謐灣",
-      "eng": "Tranquillity Bay",
-      "dir": true,
-      "term": 1,
-      "total": 2,
-      "fare": "8.4"
-    },
-    {
-      "rt": "98X",
-      "chi": "澄謐灣",
-      "eng": "Tranquillity Bay",
-      "dir": true,
-      "term": 2,
-      "total": 2,
-      "fare": "5.0"
-    },
-    {
-      "rt": "98X",
-      "chi": "西港城",
-      "eng": "Western Market",
-      "dir": false,
-      "term": 1,
-      "total": 3,
-      "fare": "8.4"
-    },
-    {
-      "rt": "98X",
-      "chi": "西港城",
-      "eng": "Western Market",
-      "dir": false,
-      "term": 2,
-      "total": 3,
-      "fare": "6.8"
-    },
-    {
-      "rt": "98X",
-      "chi": "西港城",
-      "eng": "Western Market",
-      "dir": false,
-      "term": 3,
-      "total": 3,
-      "fare": "5.8"
-    },
-      "rt": "99",
-      "chi": "此路線尚未投入服務",
-"eng": "This route is not available yet",
-      "dir": true,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-        {
-      "rt": "99",
-      "chi": "此路線尚未投入服務",
-"eng": "This route is not available yet",
-      "dir": false,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-    {
-      "rt": "N98",
-      "chi": "中環德政圍",
-      "eng": "Central Tak Ching Circuit",
-      "dir": true,
-      "term": 1,
-      "total": 2,
-      "fare": "11.6"
-    },
-    {
-      "rt": "N98",
-      "chi": "中環德政圍",
-      "eng": "Central Tak Ching Circuit",
-      "dir": true,
-      "term": 2,
-      "total": 2,
-      "fare": "5.8"
-    },
-    {
-      "rt": "N98",
-      "chi": "南山邨",
-      "eng": "Nam Shan Estate",
-      "dir": false,
-      "term": 1,
-      "total": 2,
-      "fare": "11.6"
-    },
-    {
-      "rt": "N98",
-      "chi": "南山邨",
-      "eng": "Nam Shan Estate",
-      "dir": false,
-      "term": 2,
-      "total": 2,
-      "fare": "5.8"
-    },
-        {
-      "rt": "S1",
-      "chi": "此路線尚未投入服務",
-      "eng": "This route is not available yet",
-      "dir": true,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-        {
-      "rt": "S1",
-      "chi": "此路線尚未投入服務",
-      "eng": "This route is not available yet",
-      "dir": false,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-        {
-      "rt": "S2",
-      "chi": "此路線尚未投入服務",
-      "eng": "This route is not available yet",
-      "dir": true,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-        {
-      "rt": "S2",
-      "chi": "此路線尚未投入服務",
-      "eng": "This route is not available yet",
-      "dir": false,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-        {
-      "rt": "S3",
-      "chi": "此路線尚未投入服務",
-      "eng": "This route is not available yet",
-      "dir": true,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-        {
-      "rt": "S3",
-      "chi": "此路線尚未投入服務",
-      "eng": "This route is not available yet",
-      "dir": false,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-        {
-      "rt": "B1",
-      "chi": "此路線尚未投入服務",
-      "eng": "This route is not available yet",
-      "dir": true,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-        {
-      "rt": "B1",
-      "chi": "此路線尚未投入服務",
-      "eng": "This route is not available yet",
-      "dir": false,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-        {
-      "rt": "B3",
-      "chi": "此路線尚未投入服務",
-      "eng": "This route is not available yet",
-      "dir": true,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    },
-        {
-      "rt": "B3",
-      "chi": "此路線尚未投入服務",
-      "eng": "This route is not available yet",
-      "dir": false,
-      "term": 1,
-      "total": 1,
-      "fare": "0.0"
-    }
-  ]
-}
+[
+  {
+    "routeList": [
+      "",
+      "91",
+      "91A",
+      "91B",
+      "92",
+      "92P",
+      "93",
+      "93A",
+      "93C",
+      "94",
+      "94C",
+      "94X",
+      "96",
+      "96A",
+      "96B",
+      "96E",
+      "96P",
+      "96X",
+      "98",
+      "98A",
+      "98B",
+      "98D",
+      "98F",
+      "98X",
+      "99",
+      "N93",
+      "N94",
+      "N96",
+      "N98",
+      "S1",
+      "S2",
+      "S3",
+      "B1",
+      "B3"
+    ],
+    "routeTables": [
+      {
+        "routes": [
+          "",
+          "91",
+          "91A",
+          "91B",
+          "92",
+          "92P",
+          "93",
+          "93A",
+          "93C",
+          "94",
+          "94C",
+          "94X",
+          "96",
+          "96A",
+          "96B",
+          "96E",
+          "96P",
+          "96X",
+          "98",
+          "98A",
+          "98B",
+          "98D",
+          "98F",
+          "98X",
+          "99",
+          "N93",
+          "N94",
+          "N96",
+          "N98",
+          "S1",
+          "S2",
+          "S3",
+          "B1",
+          "B3"
+        ],
+        "text": [
+          "(NEX)",
+          "連城交通",
+          "NEXTRANSIT"
+        ]
+      }
+    ],
+    "routesData": [
+      {
+        "rt": "",
+        "chi": "",
+        "eng": "",
+        "dir": false,
+        "term": 1,
+        "total": 1,
+        "fare": "0.0"
+      },
+      {
+        "rt": "91",
+        "chi": "此路線尚未投入服務",
+        "eng": "This route is not available yet",
+        "dir": true,
+        "term": 1,
+        "total": 1,
+        "fare": "0.0"
+      },
+      {
+        "rt": "91",
+        "chi": "此路線尚未投入服務",
+        "eng": "This route is not available yet",
+        "dir": false,
+        "term": 1,
+        "total": 1,
+        "fare": "0.0"
+      },
+      {
+        "rt": "91A",
+        "chi": "此路線尚未投入服務",
+        "eng": "This route is not available yet",
+        "dir": true,
+        "term": 1,
+        "total": 1,
+        "fare": "0.0"
+      },
+      {
+        "rt": "91A",
+        "chi": "此路線尚未投入服務",
+        "eng": "This route is not available yet",
+        "dir": false,
+        "term": 1,
+        "total": 1,
+        "fare": "0.0"
+      },
+      {
+        "rt": "91B",
+        "chi": "此路線尚未投入服務",
+        "eng": "This route is not available yet",
+        "dir": true,
+        "term": 1,
+        "total": 1,
+        "fare": "0.0"
+      },
+      {
+        "rt": "91B",
+        "chi": "此路線尚未投入服務",
+        "eng": "This route is not available yet",
+        "dir": false,
+        "term": 1,
+        "total": 1,
+        "fare": "0.0"
+      },
+      {
+        "rt": "92",
+        "chi": "此路線尚未投入服務",
+        "eng": "This route is not available yet",
+        "dir": true,
+        "term": 1,
+        "total": 1,
+        "fare": "0.0"
+      },
+      {
+        "rt": "92",
+        "chi": "此路線尚未投入服務",
+        "eng": "This route is not available yet",
+        "dir": false,
+        "term": 1,
+        "total": 1,
+        "fare": "0.0"
+      },
+      {
+        "rt": "92P",
+        "chi": "此路線尚未投入服務",
+        "eng": "This route is not available yet",
+        "dir": true,
+        "term": 1,
+        "total": 1,
+        "fare": "0.0"
+      },
+      {
+        "rt": "92P",
+        "chi": "此路線尚未投入服務",
+        "eng": "This route is not available yet",
+        "dir": false,
+        "term": 1,
+        "total": 1,
+        "fare": "0.0"
+      },
+      {
+        "rt": "93",
+        "chi": "恆航總部",
+        "eng": "HanwickAir HQ",
+        "dir": true,
+        "term": 1,
+        "total": 1,
+        "fare": "4.3"
+      },
+      {
+        "rt": "93",
+        "chi": "南岸",
+        "eng": "La Terrazza",
+        "dir": false,
+        "term": 1,
+        "total": 1,
+        "fare": "4.3"
+      },
+      {
+        "rt": "93A",
+        "chi": "科創城二期",
+        "eng": "Innocity Phrase 2",
+        "dir": true,
+        "term": 1,
+        "total": 2,
+        "fare": "4.3"
+      },
+      {
+        "rt": "93A",
+        "chi": "科創城二期",
+        "eng": "Innocity Phrase 2",
+        "dir": true,
+        "term": 2,
+        "total": 2,
+        "fare": "2.7"
+      },
+      {
+        "rt": "93A",
+        "chi": "中環西醫院",
+        "eng": "Central West Hospital",
+        "dir": false,
+        "term": 1,
+        "total": 1,
+        "fare": "4.3"
+      },
+      {
+        "rt": "93C",
+        "chi": "此路線尚未投入服務",
+        "eng": "This route is not available yet",
+        "dir": true,
+        "term": 1,
+        "total": 1,
+        "fare": "0.0"
+      },
+      {
+        "rt": "93C",
+        "chi": "此路線尚未投入服務",
+        "eng": "This route is not available yet",
+        "dir": false,
+        "term": 1,
+        "total": 1,
+        "fare": "0.0"
+      },
+      {
+        "rt": "N93",
+        "chi": "此路線尚未投入服務",
+        "eng": "This route is not available yet",
+        "dir": true,
+        "term": 1,
+        "total": 1,
+        "fare": "0.0"
+      },
+      {
+        "rt": "N93",
+        "chi": "此路線尚未投入服務",
+        "eng": "This route is not available yet",
+        "dir": false,
+        "term": 1,
+        "total": 1,
+        "fare": "0.0"
+      },
+      {
+        "rt": "94",
+        "chi": "中環西醫院",
+        "eng": "Central West Hospital",
+        "dir": true,
+        "term": 1,
+        "total": 1,
+        "fare": "4.3"
+      },
+      {
+        "rt": "94",
+        "chi": "外港碼頭",
+        "eng": "International Ferry Terminal",
+        "dir": false,
+        "term": 1,
+        "total": 1,
+        "fare": "4.3"
+      },
+      {
+        "rt": "94C",
+        "chi": "聖佐治前地",
+        "eng": "St. George's Square",
+        "dir": true,
+        "term": 1,
+        "total": 1,
+        "fare": "4.3"
+      },
+      {
+        "rt": "94C",
+        "chi": "機場後勤區",
+        "eng": "Airport Logistics Area",
+        "dir": false,
+        "term": 1,
+        "total": 1,
+        "fare": "5.8"
+      },
+      {
+        "rt": "94X",
+        "chi": "北嶺",
+        "eng": "Pak Leng",
+        "dir": true,
+        "term": 1,
+        "total": 1,
+        "fare": "5.8"
+      },
+      {
+        "rt": "94X",
+        "chi": "聖佐治前地",
+        "eng": "St. George's Square",
+        "dir": false,
+        "term": 1,
+        "total": 1,
+        "fare": "4.7"
+      },
+      {
+        "rt": "N94",
+        "chi": "中環西醫院",
+        "eng": "Central West Hospital",
+        "dir": true,
+        "term": 1,
+        "total": 1,
+        "fare": "5.8"
+      },
+      {
+        "rt": "N94",
+        "chi": "外港碼頭",
+        "eng": "International Ferry Terminal",
+        "dir": false,
+        "term": 1,
+        "total": 1,
+        "fare": "5.8"
+      },
+      {
+        "rt": "96",
+        "chi": "翔宏西城點",
+        "eng": "Cheung Wang West Hub",
+        "dir": true,
+        "term": 1,
+        "total": 2,
+        "fare": "12.4"
+      },
+      {
+        "rt": "96",
+        "chi": "翔宏西城點",
+        "eng": "Cheung Wang West Hub",
+        "dir": true,
+        "term": 2,
+        "total": 2,
+        "fare": "5.0"
+      },
+      {
+        "rt": "96",
+        "chi": "外港碼頭",
+        "eng": "International Ferry Terminal",
+        "dir": false,
+        "term": 1,
+        "total": 2,
+        "fare": "12.4"
+      },
+      {
+        "rt": "96",
+        "chi": "外港碼頭",
+        "eng": "International Ferry Terminal",
+        "dir": false,
+        "term": 2,
+        "total": 2,
+        "fare": "5.0"
+      },
+      {
+        "rt": "96A",
+        "chi": "恆域站",
+        "eng": "Hanwick TRR",
+        "dir": true,
+        "term": 1,
+        "total": 2,
+        "fare": "14.0"
+      },
+      {
+        "rt": "96A",
+        "chi": "恆域站",
+        "eng": "Hanwick TRR",
+        "dir": true,
+        "term": 2,
+        "total": 2,
+        "fare": "5.0"
+      },
+      {
+        "rt": "96A",
+        "chi": "中環西醫院",
+        "eng": "Central West Hospital",
+        "dir": false,
+        "term": 1,
+        "total": 2,
+        "fare": "14.0"
+      },
+      {
+        "rt": "96A",
+        "chi": "中環西醫院",
+        "eng": "Central West Hospital",
+        "dir": false,
+        "term": 2,
+        "total": 2,
+        "fare": "5.0"
+      },
+      {
+        "rt": "96B",
+        "chi": "船塢里",
+        "eng": "Shipyard Lane",
+        "dir": true,
+        "term": 1,
+        "total": 2,
+        "fare": "14.0"
+      },
+      {
+        "rt": "96B",
+        "chi": "船塢里",
+        "eng": "Shipyard Lane",
+        "dir": true,
+        "term": 2,
+        "total": 2,
+        "fare": "5.0"
+      },
+      {
+        "rt": "96B",
+        "chi": "外港碼頭",
+        "eng": "International Ferry Terminal",
+        "dir": false,
+        "term": 1,
+        "total": 3,
+        "fare": "14.0"
+      },
+      {
+        "rt": "96B",
+        "chi": "外港碼頭",
+        "eng": "International Ferry Terminal",
+        "dir": false,
+        "term": 2,
+        "total": 3,
+        "fare": "5.0"
+      },
+      {
+        "rt": "96B",
+        "chi": "外港碼頭",
+        "eng": "International Ferry Terminal",
+        "dir": false,
+        "term": 3,
+        "total": 3,
+        "fare": "2.7"
+      },
+      {
+        "rt": "96E",
+        "chi": "渡船角碼頭",
+        "eng": "Ferry Point Pier",
+        "dir": false,
+        "term": 1,
+        "total": 2,
+        "fare": "14.0"
+      },
+      {
+        "rt": "96E",
+        "chi": "渡船角碼頭",
+        "eng": "Ferry Point Pier",
+        "dir": false,
+        "term": 2,
+        "total": 2,
+        "fare": "5.0"
+      },
+      {
+        "rt": "96E",
+        "chi": "外港碼頭",
+        "eng": "International Ferry Terminal",
+        "dir": true,
+        "term": 1,
+        "total": 2,
+        "fare": "14.0"
+      },
+      {
+        "rt": "96E",
+        "chi": "外港碼頭",
+        "eng": "International Ferry Terminal",
+        "dir": true,
+        "term": 2,
+        "total": 2,
+        "fare": "5.0"
+      },
+      {
+        "rt": "96P",
+        "chi": "翔宏西域點",
+        "eng": "Cheung Wang West Hub",
+        "dir": true,
+        "term": 1,
+        "total": 2,
+        "fare": "12.4"
+      },
+      {
+        "rt": "96P",
+        "chi": "翔宏西域點",
+        "eng": "Cheung Wang West Hub",
+        "dir": true,
+        "term": 2,
+        "total": 2,
+        "fare": "5.0"
+      },
+      {
+        "rt": "96P",
+        "chi": "中環西港城",
+        "eng": "Central Western Market",
+        "dir": false,
+        "term": 1,
+        "total": 2,
+        "fare": "12.4"
+      },
+      {
+        "rt": "96P",
+        "chi": "中環西港城",
+        "eng": "Central Western Market",
+        "dir": false,
+        "term": 2,
+        "total": 2,
+        "fare": "5.0"
+      },
+      {
+        "rt": "96X",
+        "chi": "恆域站",
+        "eng": "Hanwick TRR",
+        "dir": true,
+        "term": 1,
+        "total": 2,
+        "fare": "14.0"
+      },
+      {
+        "rt": "96X",
+        "chi": "恆域站",
+        "eng": "Hanwick TRR",
+        "dir": true,
+        "term": 2,
+        "total": 2,
+        "fare": "5.0"
+      },
+      {
+        "rt": "96X",
+        "chi": "中環西港城",
+        "eng": "Central Western Market",
+        "dir": false,
+        "term": 1,
+        "total": 2,
+        "fare": "14.0"
+      },
+      {
+        "rt": "96X",
+        "chi": "中環西港城",
+        "eng": "Central Western Market",
+        "dir": false,
+        "term": 2,
+        "total": 2,
+        "fare": "5.0"
+      },
+      {
+        "rt": "N96",
+        "chi": "逸華邨",
+        "eng": "Yat Wah Estate",
+        "dir": true,
+        "term": 1,
+        "total": 3,
+        "fare": "23.9"
+      },
+      {
+        "rt": "N96",
+        "chi": "逸華邨",
+        "eng": "Yat Wah Estate",
+        "dir": true,
+        "term": 2,
+        "total": 3,
+        "fare": "7.3"
+      },
+      {
+        "rt": "N96",
+        "chi": "逸華邨",
+        "eng": "Yat Wah Estate",
+        "dir": true,
+        "term": 3,
+        "total": 3,
+        "fare": "5.8"
+      },
+      {
+        "rt": "N96",
+        "chi": "外港碼頭",
+        "eng": "International Ferry Terminal",
+        "dir": false,
+        "term": 1,
+        "total": 2,
+        "fare": "23.9"
+      },
+      {
+        "rt": "N96",
+        "chi": "外港碼頭",
+        "eng": "International Ferry Terminal",
+        "dir": false,
+        "term": 2,
+        "total": 2,
+        "fare": "5.8"
+      },
+      {
+        "rt": "98",
+        "chi": "文華邨",
+        "eng": "Man Wah Estate",
+        "dir": true,
+        "term": 1,
+        "total": 2,
+        "fare": "6.8"
+      },
+      {
+        "rt": "98",
+        "chi": "文華邨",
+        "eng": "Man Wah Estate",
+        "dir": true,
+        "term": 2,
+        "total": 2,
+        "fare": "5.0"
+      },
+      {
+        "rt": "98",
+        "chi": "中環西港城",
+        "eng": "Central Western Market",
+        "dir": false,
+        "term": 1,
+        "total": 2,
+        "fare": "6.8"
+      },
+      {
+        "rt": "98",
+        "chi": "中環西港城",
+        "eng": "Central Western Market",
+        "dir": false,
+        "term": 2,
+        "total": 2,
+        "fare": "5.0"
+      },
+      {
+        "rt": "98A",
+        "chi": "文華邨",
+        "eng": "Man Wah Estate",
+        "dir": true,
+        "term": 1,
+        "total": 2,
+        "fare": "6.2"
+      },
+      {
+        "rt": "98A",
+        "chi": "文華邨",
+        "eng": "Man Wah Estate",
+        "dir": true,
+        "term": 2,
+        "total": 2,
+        "fare": "5.0"
+      },
+      {
+        "rt": "98A",
+        "chi": "中環西醫院",
+        "eng": "Central West Hospital",
+        "dir": false,
+        "term": 1,
+        "total": 2,
+        "fare": "6.2"
+      },
+      {
+        "rt": "98A",
+        "chi": "中環西醫院",
+        "eng": "Central West Hospital",
+        "dir": false,
+        "term": 2,
+        "total": 2,
+        "fare": "5.0"
+      },
+      {
+        "rt": "98B",
+        "chi": "南山邨",
+        "eng": "Nam Shan Estate",
+        "dir": true,
+        "term": 1,
+        "total": 2,
+        "fare": "6.8"
+      },
+      {
+        "rt": "98B",
+        "chi": "南山邨",
+        "eng": "Nam Shan Estate",
+        "dir": true,
+        "term": 2,
+        "total": 2,
+        "fare": "5.0"
+      },
+      {
+        "rt": "98B",
+        "chi": "外港碼頭",
+        "eng": "International Ferry Terminal",
+        "dir": false,
+        "term": 1,
+        "total": 2,
+        "fare": "6.8"
+      },
+      {
+        "rt": "98B",
+        "chi": "外港碼頭",
+        "eng": "International Ferry Terminal",
+        "dir": false,
+        "term": 2,
+        "total": 2,
+        "fare": "4.3"
+      },
+      {
+        "rt": "98D",
+        "chi": "南山邨",
+        "eng": "Nam Shan Estate",
+        "dir": true,
+        "term": 1,
+        "total": 2,
+        "fare": "6.8"
+      },
+      {
+        "rt": "98D",
+        "chi": "南山邨",
+        "eng": "Nam Shan Estate",
+        "dir": true,
+        "term": 2,
+        "total": 2,
+        "fare": "4.3"
+      },
+      {
+        "rt": "98D",
+        "chi": "皇家布倫東大學",
+        "eng": "Royal Brendon University",
+        "dir": false,
+        "term": 1,
+        "total": 2,
+        "fare": "6.8"
+      },
+      {
+        "rt": "98D",
+        "chi": "皇家布倫東大學",
+        "eng": "Royal Brendon University",
+        "dir": false,
+        "term": 2,
+        "total": 2,
+        "fare": "5.0"
+      },
+      {
+        "rt": "98F",
+        "chi": "中環博覽館",
+        "eng": "Central Expo",
+        "dir": true,
+        "term": 1,
+        "total": 2,
+        "fare": "6.8"
+      },
+      {
+        "rt": "98F",
+        "chi": "中環博覽館",
+        "eng": "Central Expo",
+        "dir": true,
+        "term": 2,
+        "total": 2,
+        "fare": "5.0"
+      },
+      {
+        "rt": "98F",
+        "chi": "海盛邨",
+        "eng": "Hoi Shing Estate",
+        "dir": false,
+        "term": 1,
+        "total": 2,
+        "fare": "6.8"
+      },
+      {
+        "rt": "98F",
+        "chi": "海盛邨",
+        "eng": "Hoi Shing Estate",
+        "dir": false,
+        "term": 2,
+        "total": 2,
+        "fare": "5.0"
+      },
+      {
+        "rt": "98X",
+        "chi": "澄謐灣",
+        "eng": "Tranquillity Bay",
+        "dir": true,
+        "term": 1,
+        "total": 2,
+        "fare": "8.4"
+      },
+      {
+        "rt": "98X",
+        "chi": "澄謐灣",
+        "eng": "Tranquillity Bay",
+        "dir": true,
+        "term": 2,
+        "total": 2,
+        "fare": "5.0"
+      },
+      {
+        "rt": "98X",
+        "chi": "西港城",
+        "eng": "Western Market",
+        "dir": false,
+        "term": 1,
+        "total": 3,
+        "fare": "8.4"
+      },
+      {
+        "rt": "98X",
+        "chi": "西港城",
+        "eng": "Western Market",
+        "dir": false,
+        "term": 2,
+        "total": 3,
+        "fare": "6.8"
+      },
+      {
+        "rt": "98X",
+        "chi": "西港城",
+        "eng": "Western Market",
+        "dir": false,
+        "term": 3,
+        "total": 3,
+        "fare": "5.8"
+      },
+      "rt",
+      ":",
+      "99",
+      "chi",
+      ":",
+      "此路線尚未投入服務",
+      "eng",
+      ":",
+      "This route is not available yet",
+      "dir",
+      ": true",
+      "term",
+      ": 1",
+      "total",
+      ": 1",
+      "fare",
+      ":",
+      "0.0"
+    ]
+  },
+  {
+    "rt": "99",
+    "chi": "此路線尚未投入服務",
+    "eng": "This route is not available yet",
+    "dir": false,
+    "term": 1,
+    "total": 1,
+    "fare": "0.0"
+  },
+  {
+    "rt": "N98",
+    "chi": "中環德政圍",
+    "eng": "Central Tak Ching Circuit",
+    "dir": true,
+    "term": 1,
+    "total": 2,
+    "fare": "11.6"
+  },
+  {
+    "rt": "N98",
+    "chi": "中環德政圍",
+    "eng": "Central Tak Ching Circuit",
+    "dir": true,
+    "term": 2,
+    "total": 2,
+    "fare": "5.8"
+  },
+  {
+    "rt": "N98",
+    "chi": "南山邨",
+    "eng": "Nam Shan Estate",
+    "dir": false,
+    "term": 1,
+    "total": 2,
+    "fare": "11.6"
+  },
+  {
+    "rt": "N98",
+    "chi": "南山邨",
+    "eng": "Nam Shan Estate",
+    "dir": false,
+    "term": 2,
+    "total": 2,
+    "fare": "5.8"
+  },
+  {
+    "rt": "S1",
+    "chi": "此路線尚未投入服務",
+    "eng": "This route is not available yet",
+    "dir": true,
+    "term": 1,
+    "total": 1,
+    "fare": "0.0"
+  },
+  {
+    "rt": "S1",
+    "chi": "此路線尚未投入服務",
+    "eng": "This route is not available yet",
+    "dir": false,
+    "term": 1,
+    "total": 1,
+    "fare": "0.0"
+  },
+  {
+    "rt": "S2",
+    "chi": "此路線尚未投入服務",
+    "eng": "This route is not available yet",
+    "dir": true,
+    "term": 1,
+    "total": 1,
+    "fare": "0.0"
+  },
+  {
+    "rt": "S2",
+    "chi": "此路線尚未投入服務",
+    "eng": "This route is not available yet",
+    "dir": false,
+    "term": 1,
+    "total": 1,
+    "fare": "0.0"
+  },
+  {
+    "rt": "S3",
+    "chi": "此路線尚未投入服務",
+    "eng": "This route is not available yet",
+    "dir": true,
+    "term": 1,
+    "total": 1,
+    "fare": "0.0"
+  },
+  {
+    "rt": "S3",
+    "chi": "此路線尚未投入服務",
+    "eng": "This route is not available yet",
+    "dir": false,
+    "term": 1,
+    "total": 1,
+    "fare": "0.0"
+  },
+  {
+    "rt": "B1",
+    "chi": "此路線尚未投入服務",
+    "eng": "This route is not available yet",
+    "dir": true,
+    "term": 1,
+    "total": 1,
+    "fare": "0.0"
+  },
+  {
+    "rt": "B1",
+    "chi": "此路線尚未投入服務",
+    "eng": "This route is not available yet",
+    "dir": false,
+    "term": 1,
+    "total": 1,
+    "fare": "0.0"
+  },
+  {
+    "rt": "B3",
+    "chi": "此路線尚未投入服務",
+    "eng": "This route is not available yet",
+    "dir": true,
+    "term": 1,
+    "total": 1,
+    "fare": "0.0"
+  },
+  {
+    "rt": "B3",
+    "chi": "此路線尚未投入服務",
+    "eng": "This route is not available yet",
+    "dir": false,
+    "term": 1,
+    "total": 1,
+    "fare": "0.0"
+  }
+]
