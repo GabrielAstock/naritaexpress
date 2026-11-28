@@ -490,13 +490,15 @@ while wait() do
 		wait(4)
 		
 	--elseif script.Parent.Model.Rt.R.Num.Text == "B1Y" then
-		--show("rbxassetid://105685342078024","rbxassetid://126798930142924","rbxassetid://97821441322668")
+		--show("rbxassetid://81239567256589","rbxassetid://70852367069345","rbxassetid://97821441322668")
 		--wait(4)
-		--show("rbxassetid://88884196027205","rbxassetid://81773188496086","rbxassetid://97821441322668")
+		--show("rbxassetid://91927214233789","rbxassetid://97741581126020","rbxassetid://97821441322668")
 		--wait(4)
 		
 	--elseif script.Parent.Model.Rt.R.Num.Text == "B1Z" then
 		--show("rbxassetid://88295298090665","rbxassetid://74165048448556","rbxassetid://97821441322668")
+		--wait(4)
+		--show("rbxassetid://91927214233789","rbxassetid://97741581126020","rbxassetid://97821441322668")
 		--wait(4)
 		
 	--elseif script.Parent.Model.Rt.R.Num.Text == "B3Y" then
