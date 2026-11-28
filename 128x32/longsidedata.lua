@@ -510,10 +510,18 @@ while wait() do
 		--elseif script.Parent.Model.Rt.R.Num.Text == "S1Y" then
 		--show("rbxassetid://88465115939661","rbxassetid://121118891823224","rbxassetid://127725962050309")
 		--wait(4)	
+		--show("rbxassetid://140006390844236","rbxassetid://137437660738991","rbxassetid://127725962050309")
+		--wait(4)	
+		--show("rbxassetid://123135999734766","rbxassetid://131570073365440","rbxassetid://127725962050309")
+		--wait(4)	
 		
 		--elseif script.Parent.Model.Rt.R.Num.Text == "S1Z" then
 		--show("rbxassetid://133200189256109","rbxassetid://107800853624582","rbxassetid://127725962050309")
 		--wait(4)
+		--show("rbxassetid://140006390844236","rbxassetid://137437660738991","rbxassetid://127725962050309")
+		--wait(4)	
+		--show("rbxassetid://123135999734766","rbxassetid://131570073365440","rbxassetid://127725962050309")
+		--wait(4)	
 		
 		--elseif script.Parent.Model.Rt.R.Num.Text == "S2Y" then
 		--show("rbxassetid://124704596732973","rbxassetid://105211279921673","rbxassetid://95335148158263")
