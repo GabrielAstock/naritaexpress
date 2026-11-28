@@ -522,10 +522,18 @@ while wait() do
 		elseif script.Parent.Model.Rt.R.Num.Text == "S1Y" then
 		show("rbxassetid://119988957557031","rbxassetid://121118891823224","rbxassetid://127725962050309")
 		wait(4)
+		show("rbxassetid://85289347851164","rbxassetid://137437660738991","rbxassetid://127725962050309")
+		wait(4)	
+		show("rbxassetid://73411636195668","rbxassetid://131570073365440","rbxassetid://127725962050309")
+		wait(4)	
 
 		elseif script.Parent.Model.Rt.R.Num.Text == "S1Z" then
 		show("rbxassetid://73762841708500","rbxassetid://107800853624582","rbxassetid://127725962050309")
 		wait(4)
+		show("rbxassetid://85289347851164","rbxassetid://137437660738991","rbxassetid://127725962050309")
+		wait(4)	
+		show("rbxassetid://73411636195668","rbxassetid://131570073365440","rbxassetid://127725962050309")
+		wait(4)	
 
 		elseif script.Parent.Model.Rt.R.Num.Text == "S2Y" then
 		show("rbxassetid://91060231385525","rbxassetid://105211279921673","rbxassetid://95335148158263")
