@@ -1,4 +1,4 @@
---[ NEXT HANOVER DISPLAY DATA]
+--NEXT HANOVER DISPLAY DATA
 
 function show(front,sideL,side)
 	script.Parent.Front.L.Route.Image = front
@@ -11,7 +11,7 @@ end
 
 while wait() do
 
-	-- Non-RT DATA
+	--Non-RT DATA
 
 
 	if script.Parent.Model.Rt.R.Num.Text == "V" then
