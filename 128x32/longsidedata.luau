@@ -6,7 +6,6 @@ function show(front,sideL,side)
 	script.Parent.RearL.R.Route.Image = sideL
 	script.Parent.Side.R.Route.Image = side
 	script.Parent.Rear.R.Route.Image = side
-
 end
 
 
@@ -167,7 +166,6 @@ while wait() do
 	elseif script.Parent.Model.Rt.R.Num.Text == "93Z" then
 		show("rbxassetid://125017514363701","rbxassetid://100904023751559","rbxassetid://83256804305554")
 
-
 	elseif script.Parent.Model.Rt.R.Num.Text == "93AY" then
 		show("rbxassetid://86672910832269","rbxassetid://115065688476123","rbxassetid://86375442700030")
 		wait(4)
@@ -209,7 +207,7 @@ while wait() do
 		show("rbxassetid://133046807543301","rbxassetid://115490958696123","rbxassetid://83178639357095")
 		wait(4)
 
-	elseif script.Parent.Model.Rt.R.Num.Text == "94Z" then -- side fixed 10.18
+	elseif script.Parent.Model.Rt.R.Num.Text == "94Z" then --side fixed 10.18
 		show("rbxassetid://106299889192925","rbxassetid://114437739992027","rbxassetid://83178639357095")
 		wait(4)
 		show("rbxassetid://81633705130410","rbxassetid://90289713183615","rbxassetid://83178639357095")
@@ -219,13 +217,13 @@ while wait() do
 		show("rbxassetid://133046807543301","rbxassetid://115490958696123","rbxassetid://83178639357095")
 		wait(4)
 		
-	elseif script.Parent.Model.Rt.R.Num.Text == "94CY" then -- side fixed 10.18
+	elseif script.Parent.Model.Rt.R.Num.Text == "94CY" then --side fixed 10.18
 		show("rbxassetid://81245275199300","rbxassetid://131356022067121","rbxassetid://127881315893669")
 
-	elseif script.Parent.Model.Rt.R.Num.Text == "94CZ" then -- side fixed 10.18
+	elseif script.Parent.Model.Rt.R.Num.Text == "94CZ" then --side fixed 10.18
 		show("rbxassetid://80581342731971","rbxassetid://108815923942315","rbxassetid://127881315893669")
 
-	elseif script.Parent.Model.Rt.R.Num.Text == "94XY" then -- front fixed 10.18
+	elseif script.Parent.Model.Rt.R.Num.Text == "94XY" then --front fixed 10.18
 		show("rbxassetid://103970679211201","rbxassetid://72417202767823","rbxassetid://95162568854311")
 		wait(4)
 		show("rbxassetid://110790551866840","rbxassetid://84394468737821","rbxassetid://95162568854311")
