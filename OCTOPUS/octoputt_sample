@@ -227,39 +227,48 @@
       },
       {
         "rt": "93C",
-        "chi": "此路線尚未投入服務",
-        "eng": "This route is not available yet",
+        "chi": "機場後勤區",
+        "eng": "Airport Logistics Area",
         "dir": true,
         "term": 1,
         "total": 1,
-        "fare": "0.0"
+        "fare": "7.3"
       },
       {
         "rt": "93C",
-        "chi": "此路線尚未投入服務",
-        "eng": "This route is not available yet",
+        "chi": "南岸",
+        "eng": "La Terrazza",
         "dir": false,
         "term": 1,
-        "total": 1,
-        "fare": "0.0"
+        "total": 2,
+        "fare": "7.3"
       },
       {
-        "rt": "N93",
-        "chi": "此路線尚未投入服務",
-        "eng": "This route is not available yet",
+        "rt": "93C",
+        "chi": "南岸",
+        "eng": "La Terrazza",
+        "dir": false,
+        "term": 2,
+        "total": 2,
+        "fare": "5.0"
+      },
+      {
+        "rt": "N93", 
+        "chi": "恆航總部",
+        "eng": "HanwickAir HQ",
         "dir": true,
         "term": 1,
         "total": 1,
-        "fare": "0.0"
+        "fare": "8.4"
       },
       {
         "rt": "N93",
-        "chi": "此路線尚未投入服務",
-        "eng": "This route is not available yet",
+        "chi": "流水坑",
+        "eng": "Lau Shui Hang",
         "dir": false,
         "term": 1,
         "total": 1,
-        "fare": "0.0"
+        "fare": "8.4"
       },
       {
         "rt": "94",
@@ -286,7 +295,7 @@
         "dir": true,
         "term": 1,
         "total": 1,
-        "fare": "4.3"
+        "fare": "7.3"
       },
       {
         "rt": "94C",
@@ -295,7 +304,7 @@
         "dir": false,
         "term": 1,
         "total": 1,
-        "fare": "5.8"
+        "fare": "7.3"
       },
       {
         "rt": "94X",
