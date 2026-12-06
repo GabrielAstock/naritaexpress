@@ -573,7 +573,7 @@
         "eng": "Yat Wah Estate",
         "dir": true,
         "term": 1,
-        "total": 3,
+        "total": 2,
         "fare": "23.9"
       },
       {
@@ -582,22 +582,13 @@
         "eng": "Yat Wah Estate",
         "dir": true,
         "term": 2,
-        "total": 3,
-        "fare": "7.3"
-      },
-      {
-        "rt": "N96",
-        "chi": "逸華邨",
-        "eng": "Yat Wah Estate",
-        "dir": true,
-        "term": 3,
-        "total": 3,
+        "total": 2,
         "fare": "5.8"
       },
       {
         "rt": "N96",
-        "chi": "外港碼頭",
-        "eng": "International Ferry Terminal",
+        "chi": "勞鐵恆域站",
+        "eng": "Hanwick TRR Station",
         "dir": false,
         "term": 1,
         "total": 2,
@@ -605,12 +596,12 @@
       },
       {
         "rt": "N96",
-        "chi": "外港碼頭",
-        "eng": "International Ferry Terminal",
+        "chi": "勞鐵恆域站",
+        "eng": "Hanwick TRR Station",
         "dir": false,
         "term": 2,
         "total": 2,
-        "fare": "5.8"
+        "fare": "7.3"
       },
       {
         "rt": "98",
