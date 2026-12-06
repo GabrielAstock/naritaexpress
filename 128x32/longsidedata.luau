@@ -102,24 +102,6 @@ while wait() do
 		show("rbxassetid://128032856649426","rbxassetid://132521008611180","rbxassetid://94027542078675")
 		wait(4)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 		--Depots
 
 		--Hanwick Data
