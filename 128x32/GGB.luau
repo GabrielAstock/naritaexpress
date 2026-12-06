@@ -35,61 +35,61 @@ while wait() do
 		show("rbxassetid://94531140235194","rbxassetid://107866493174639","rbxassetid://76869881309652")
 
 	elseif script.Parent.Model.Rt.R.Num.Text == "PR1" then
-		show("rbxassetid://82255739825431","rbxassetid://78487285462186","rbxassetid://135876217478364")
+		show("rbxassetid://72980375550505","rbxassetid://137126576177261","rbxassetid://90608644062624")
 		wait(4)
 		show("rbxassetid://89082336936210","rbxassetid://92547612218438","rbxassetid://80133103301555")
 		wait(4)
 
 	elseif script.Parent.Model.Rt.R.Num.Text == "PR2" then
-		show("rbxassetid://82255739825431","rbxassetid://78487285462186","rbxassetid://135876217478364")
+		show("rbxassetid://72980375550505","rbxassetid://137126576177261","rbxassetid://90608644062624")
 		wait(4)
 		show("rbxassetid://86071193172641","rbxassetid://136443815665766","rbxassetid://84249404700441")
 		wait(4)
 
 	elseif script.Parent.Model.Rt.R.Num.Text == "PR3" then
-		show("rbxassetid://82255739825431","rbxassetid://78487285462186","rbxassetid://135876217478364")
+		show("rbxassetid://72980375550505","rbxassetid://137126576177261","rbxassetid://90608644062624")
 		wait(4)
 		show("rbxassetid://113996691866791","rbxassetid://77370276039468","rbxassetid://136063459198789")
 		wait(4)
 
 	elseif script.Parent.Model.Rt.R.Num.Text == "PR4" then
-		show("rbxassetid://82255739825431","rbxassetid://78487285462186","rbxassetid://135876217478364")
+		show("rbxassetid://72980375550505","rbxassetid://137126576177261","rbxassetid://90608644062624")
 		wait(4)
 		show("rbxassetid://70838095188941","rbxassetid://71377989784456","rbxassetid://77834321857993")
 		wait(4)
 
 	elseif script.Parent.Model.Rt.R.Num.Text == "PR5" then
-		show("rbxassetid://82255739825431","rbxassetid://78487285462186","rbxassetid://135876217478364")
+		show("rbxassetid://72980375550505","rbxassetid://137126576177261","rbxassetid://90608644062624")
 		wait(4)
 		show("rbxassetid://73784610343650","rbxassetid://128020077567192","rbxassetid://95880630076298")
 		wait(4)
 
 	elseif script.Parent.Model.Rt.R.Num.Text == "PR6" then
-		show("rbxassetid://82255739825431","rbxassetid://78487285462186","rbxassetid://135876217478364")
+		show("rbxassetid://72980375550505","rbxassetid://137126576177261","rbxassetid://90608644062624")
 		wait(4)
 		show("rbxassetid://85574975479008","rbxassetid://89148456168731","rbxassetid://115230341403690")
 		wait(4)
 
 	elseif script.Parent.Model.Rt.R.Num.Text == "PR7" then
-		show("rbxassetid://82255739825431","rbxassetid://78487285462186","rbxassetid://135876217478364")
+		show("rbxassetid://72980375550505","rbxassetid://137126576177261","rbxassetid://90608644062624")
 		wait(4)
 		show("rbxassetid://130269064942646","rbxassetid://127407559923201","rbxassetid://102288705541551")
 		wait(4)
 
 	elseif script.Parent.Model.Rt.R.Num.Text == "PR8" then
-		show("rbxassetid://82255739825431","rbxassetid://78487285462186","rbxassetid://135876217478364")
+		show("rbxassetid://72980375550505","rbxassetid://137126576177261","rbxassetid://90608644062624")
 		wait(4)
 		show("rbxassetid://93686717149365","rbxassetid://98058704818801","rbxassetid://105504832486606")
 		wait(4)
 		
 	elseif script.Parent.Model.Rt.R.Num.Text == "PR9" then
-		show("rbxassetid://82255739825431","rbxassetid://78487285462186","rbxassetid://135876217478364")
+		show("rbxassetid://72980375550505","rbxassetid://137126576177261","rbxassetid://90608644062624")
 		wait(4)
 		show("rbxassetid://133622360343223","rbxassetid://76300134033019","rbxassetid://129782297410539")
 		wait(4)
 		
 	elseif script.Parent.Model.Rt.R.Num.Text == "PR10" then
-		show("rbxassetid://82255739825431","rbxassetid://78487285462186","rbxassetid://135876217478364")
+		show("rbxassetid://72980375550505","rbxassetid://137126576177261","rbxassetid://90608644062624")
 		wait(4)
 		show("rbxassetid://118667283734127","rbxassetid://81001744813750","rbxassetid://119721757552415")
 		wait(4)
@@ -106,16 +106,16 @@ while wait() do
 		--Hanwick Data
 
 		elseif script.Parent.Model.Rt.R.Num.Text == "U2Y" then
-		show("rbxassetid://116044349220087","rbxassetid://119909877198903","rbxassetid://87395869790134")
+		show("rbxassetid://80713739964348","rbxassetid://112731155731202","rbxassetid://83336693360727")
 		 wait(4)
-		show("rbxassetid://130836119516733","rbxassetid://103822926316157","rbxassetid://87395869790134")
+		show("rbxassetid://101473413185483","rbxassetid://76267348458825","rbxassetid://83336693360727")
 		 wait(4)
-    show("rbxassetid://76252532695130","rbxassetid://77347519176958","rbxassetid://87395869790134")
+    show("rbxassetid://77501703042791","rbxassetid://93871302139355","rbxassetid://83336693360727")
 
 		elseif script.Parent.Model.Rt.R.Num.Text == "U2Z" then
-    show("rbxassetid://101350585814171","rbxassetid://116457252123566","rbxassetid://87395869790134")
+    show("rbxassetid://122106949023120","rbxassetid://114238833662573","rbxassetid://83336693360727")
     wait(4)
-    show("rbxassetid://76252532695130","rbxassetid://77347519176958","rbxassetid://87395869790134")
+    show("rbxassetid://77501703042791","rbxassetid://93871302139355","rbxassetid://83336693360727")
 
 		--yick data
 
@@ -213,7 +213,7 @@ while wait() do
 		show("rbxassetid://132930764125283","rbxassetid://87659423680192","")
 
 	elseif script.Parent.Model.Rt.R.Num.Text == "" then
-		show("rbxassetid://82255739825431","rbxassetid://78487285462186","rbxassetid://135876217478364")
+		show("rbxassetid://72980375550505","rbxassetid://137126576177261","rbxassetid://90608644062624")
 		
 	else show("","","")
         script.Parent.Front.R.Num.Text = script.Parent.Model.Rt.R.Num.Text
