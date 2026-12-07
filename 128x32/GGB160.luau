@@ -108,16 +108,16 @@ while wait() do
 		--Hanwick Data
 
 		elseif script.Parent.Model.Rt.R.Num.Text == "U2Y" then
-		show("rbxassetid://115050767190877","rbxassetid://112731155731202","rbxassetid://83336693360727")
+		show("rbxassetid://72231838982163","rbxassetid://112731155731202","rbxassetid://83336693360727")
 		 wait(4)
-		show("rbxassetid://110706914651389","rbxassetid://76267348458825","rbxassetid://83336693360727")
+		show("rbxassetid://95050465070965","rbxassetid://76267348458825","rbxassetid://83336693360727")
 		 wait(4)
-    show("rbxassetid://108337555572562","rbxassetid://93871302139355","rbxassetid://83336693360727")
+    show("rbxassetid://111980773171972","rbxassetid://93871302139355","rbxassetid://83336693360727")
 
 		elseif script.Parent.Model.Rt.R.Num.Text == "U2Z" then
-    show("rbxassetid://118729268212413","rbxassetid://114238833662573","rbxassetid://83336693360727")
+    show("rbxassetid://108434786912954","rbxassetid://114238833662573","rbxassetid://83336693360727")
     wait(4)
-    show("rbxassetid://108337555572562","rbxassetid://93871302139355","rbxassetid://83336693360727")
+    show("rbxassetid://111980773171972","rbxassetid://93871302139355","rbxassetid://83336693360727")
 
 
 		--yick data
