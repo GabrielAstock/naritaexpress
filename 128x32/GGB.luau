@@ -117,6 +117,7 @@ while wait() do
     show("rbxassetid://122106949023120","rbxassetid://114238833662573","rbxassetid://83336693360727")
     wait(4)
     show("rbxassetid://77501703042791","rbxassetid://93871302139355","rbxassetid://83336693360727")
+    wait(4)
 
 		--yick data
 
