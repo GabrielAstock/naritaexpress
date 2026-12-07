@@ -111,6 +111,7 @@ while wait() do
 		show("rbxassetid://101473413185483","rbxassetid://76267348458825","rbxassetid://83336693360727")
 		 wait(4)
     show("rbxassetid://77501703042791","rbxassetid://93871302139355","rbxassetid://83336693360727")
+		 wait(4)
 
 		elseif script.Parent.Model.Rt.R.Num.Text == "U2Z" then
     show("rbxassetid://122106949023120","rbxassetid://114238833662573","rbxassetid://83336693360727")
