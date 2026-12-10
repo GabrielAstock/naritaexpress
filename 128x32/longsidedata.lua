@@ -656,7 +656,7 @@ while wait() do
 	elseif script.Parent.Model.Rt.R.Num.Text == "AKB48" then
 		show("rbxassetid://80952487920572","rbxassetid://87291511075536","rbxassetid://102271909574172")
 
-	elseif script.Parent.Model.Rt.R.Num.Text == "TURBOJET" then
+	elseif script.Parent.Model.Rt.R.Num.Text == "TBJ" then
 		show("rbxassetid://117008575769793","rbxassetid://117459853023312","rbxassetid://99484066309871")
 		wait(3)
 		show("rbxassetid://130503852356402","rbxassetid://76938134851583","rbxassetid://99484066309871")
@@ -668,16 +668,16 @@ while wait() do
 	elseif script.Parent.Model.Rt.R.Num.Text == "KQ" then
 		show("rbxassetid://115970468804629","rbxassetid://102823519777051","rbxassetid://125769629647289")
 
-	elseif script.Parent.Model.Rt.R.Num.Text == "TSUKUBA" then
+	elseif script.Parent.Model.Rt.R.Num.Text == "TX" then
 		show("rbxassetid://100063830444570","rbxassetid://125766369956632","rbxassetid://86372581270389")
 
 	elseif script.Parent.Model.Rt.R.Num.Text == "XMAS" then
 		show("rbxassetid://130224288751468","rbxassetid://132971516586660","rbxassetid://102326673073314")
 
-	elseif script.Parent.Model.Rt.R.Num.Text == "ENGLAND" then
+	elseif script.Parent.Model.Rt.R.Num.Text == "ENG" then
 		show("rbxassetid://119174845595766","rbxassetid://129292858788285","rbxassetid://86728013662644")
 
-	elseif script.Parent.Model.Rt.R.Num.Text == "FRIPSIDE" then
+	elseif script.Parent.Model.Rt.R.Num.Text == "FRIP" then
 		show("rbxassetid://132930764125283","rbxassetid://87659423680192","")
 
 	elseif script.Parent.Model.Rt.R.Num.Text == "" then
