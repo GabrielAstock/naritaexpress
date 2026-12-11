@@ -128,18 +128,6 @@ while wait() do
 		show("rbxassetid://126307343207949","rbxassetid://106063893190380","rbxassetid://120953821333385")
 		wait(4)
 
-		elseif script.Parent.Model.Rt.R.Num.Text == "91BY" then
-		show("rbxassetid://123941200049467","rbxassetid://136898258446540","rbxassetid://93140981280834")
-		wait(4)
-		show("rbxassetid://88834974833339","rbxassetid://73417493734195","rbxassetid://93140981280834")
-		wait(4)
-
-		elseif script.Parent.Model.Rt.R.Num.Text == "91BZ" then
-		show("rbxassetid://132196349535321","rbxassetid://128440591901863","rbxassetid://93140981280834")
-		wait(4)
-		show("rbxassetid://88834974833339","rbxassetid://73417493734195","rbxassetid://93140981280834")
-		wait(4)
-
 		elseif script.Parent.Model.Rt.R.Num.Text == "92Y" then
 		show("rbxassetid://84306752612798","rbxassetid://88139064677407","rbxassetid://90421543289155")
 		wait(4)
