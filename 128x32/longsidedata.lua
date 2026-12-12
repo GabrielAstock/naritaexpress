@@ -151,7 +151,7 @@ while wait() do
 		--wait(4)
 		
 		--elseif script.Parent.Model.Rt.R.Num.Text == "92Z" then
-		--show("rbxassetid://82731968968305","rbxassetid://137865446648723","rbxassetid://90421543289155")
+		--show("rbxassetid://125092621418842","rbxassetid://78999869931631","rbxassetid://90421543289155")
 		--wait(4)
 		
 		--elseif script.Parent.Model.Rt.R.Num.Text == "92PY" then
