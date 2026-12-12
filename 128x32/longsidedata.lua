@@ -123,7 +123,21 @@ while wait() do
 		--Depots
 
 		--Hanwick Data
+		
+		--elseif script.Parent.Model.Rt.R.Num.Text == "595Y" then
+		--show("rbxassetid://94779673970068","rbxassetid://72325872452996","rbxassetid://80580271922816")
+		--wait(4)
+		--show("rbxassetid://78827859256095","rbxassetid://138038096838734","rbxassetid://80580271922816")
+		--wait(4)
 
+		--elseif script.Parent.Model.Rt.R.Num.Text == "595Z" then
+		--show("rbxassetid://120303943913506","rbxassetid://126270919162865","rbxassetid://80580271922816")
+		--wait(4)
+		--show("rbxassetid://96788309561437","rbxassetid://110833355805715","rbxassetid://80580271922816")
+		--wait(4)
+		--show("rbxassetid://74348918733006","rbxassetid://102010630905606","rbxassetid://80580271922816")
+		--wait(4)
+		
 		--elseif script.Parent.Model.Rt.R.Num.Text == "91Y" then
 		--show("rbxassetid://106421642094131","rbxassetid://108708457403490","rbxassetid://131184561442788")
 		--wait(4)
