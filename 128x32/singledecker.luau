@@ -106,6 +106,20 @@ while wait() do
 
 		--Hanwick Data
 
+		elseif script.Parent.Model.Rt.R.Num.Text == "595Y" then
+		show("rbxassetid://124495783626034","rbxassetid://72325872452996","rbxassetid://80580271922816")
+		wait(4)
+		show("rbxassetid://81423588615698","rbxassetid://138038096838734","rbxassetid://80580271922816")
+		wait(4)
+
+		elseif script.Parent.Model.Rt.R.Num.Text == "595Z" then
+		show("rbxassetid://133357508483678","rbxassetid://126270919162865","rbxassetid://80580271922816")
+		wait(4)
+		show("rbxassetid://137447598076334","rbxassetid://110833355805715","rbxassetid://80580271922816")
+		wait(4)
+		show("rbxassetid://136509105858114","rbxassetid://102010630905606","rbxassetid://80580271922816")
+		wait(4)
+
 		elseif script.Parent.Model.Rt.R.Num.Text == "91Y" then
 		show("rbxassetid://104415574052874","rbxassetid://108708457403490","rbxassetid://131184561442788")
 		wait(4)
