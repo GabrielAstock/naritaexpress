@@ -1,6 +1,7 @@
 {
     "routeList": [
       "",
+      "594",
       "595",
       "91",
       "91A",
@@ -39,6 +40,7 @@
       {
         "routes": [
           "",
+          "594",
           "595",
           "91",
           "91A",
@@ -85,6 +87,24 @@
         "rt": "",
         "chi": "",
         "eng": "",
+        "dir": false,
+        "term": 1,
+        "total": 1,
+        "fare": "0.0"
+      },
+      {
+        "rt": "594",
+        "chi": "此路線尚未投入服務",
+        "eng": "This route is not available yet",
+        "dir": true,
+        "term": 1,
+        "total": 1,
+        "fare": "0.0"
+      },
+      {
+        "rt": "594",
+        "chi": "此路線尚未投入服務",
+        "eng": "This route is not available yet",
         "dir": false,
         "term": 1,
         "total": 1,
