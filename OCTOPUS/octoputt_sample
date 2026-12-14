@@ -1,6 +1,7 @@
 {
     "routeList": [
       "",
+      "353",
       "594",
       "595",
       "91",
@@ -40,6 +41,7 @@
       {
         "routes": [
           "",
+          "353",
           "594",
           "595",
           "91",
@@ -87,6 +89,24 @@
         "rt": "",
         "chi": "",
         "eng": "",
+        "dir": false,
+        "term": 1,
+        "total": 1,
+        "fare": "0.0"
+      },
+      {
+        "rt": "353",
+        "chi": "此路線只於指定日子提供服務",
+        "eng": "This route is only available on specified dates",
+        "dir": true,
+        "term": 1,
+        "total": 1,
+        "fare": "0.0"
+      },
+      {
+        "rt": "353",
+        "chi": "此路線只於指定日子提供服務",
+        "eng": "This route is only available on specified dates",
         "dir": false,
         "term": 1,
         "total": 1,
