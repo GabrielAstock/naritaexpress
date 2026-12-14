@@ -719,6 +719,7 @@ while wait() do
 		show("rbxassetid://87290154770131","rbxassetid://91635280603257","rbxassetid://97019838659675")
 		wait(4)
 		show("rbxassetid://130224288751468","rbxassetid://132971516586660","rbxassetid://102326673073314")
+		wait(4)
 		
 	else show("","","")
         script.Parent.Front.R.Num.Text = script.Parent.Model.Rt.R.Num.Text
