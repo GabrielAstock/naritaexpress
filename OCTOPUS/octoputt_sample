@@ -695,7 +695,7 @@
         "dir": true,
         "term": 2,
         "total": 2,
-        "fare": "5.0"
+        "fare": "4.3"
       },
       {
         "rt": "98A",
@@ -713,43 +713,43 @@
         "dir": false,
         "term": 2,
         "total": 2,
-        "fare": "5.0"
-      },
-      {
-        "rt": "98B",
-        "chi": "南山邨",
-        "eng": "Nam Shan Estate",
-        "dir": true,
-        "term": 1,
-        "total": 2,
-        "fare": "6.8"
-      },
-      {
-        "rt": "98B",
-        "chi": "南山邨",
-        "eng": "Nam Shan Estate",
-        "dir": true,
-        "term": 2,
-        "total": 2,
-        "fare": "5.0"
-      },
-      {
-        "rt": "98B",
-        "chi": "外港碼頭",
-        "eng": "International Ferry Terminal",
-        "dir": false,
-        "term": 1,
-        "total": 2,
-        "fare": "6.8"
-      },
-      {
-        "rt": "98B",
-        "chi": "外港碼頭",
-        "eng": "International Ferry Terminal",
-        "dir": false,
-        "term": 2,
-        "total": 2,
         "fare": "4.3"
+      },
+      {
+        "rt": "98B",
+        "chi": "南山邨",
+        "eng": "Nam Shan Estate",
+        "dir": true,
+        "term": 1,
+        "total": 2,
+        "fare": "6.8"
+      },
+      {
+        "rt": "98B",
+        "chi": "南山邨",
+        "eng": "Nam Shan Estate",
+        "dir": true,
+        "term": 2,
+        "total": 2,
+        "fare": "5.0"
+      },
+      {
+        "rt": "98B",
+        "chi": "外港碼頭",
+        "eng": "International Ferry Terminal",
+        "dir": false,
+        "term": 1,
+        "total": 2,
+        "fare": "6.8"
+      },
+      {
+        "rt": "98B",
+        "chi": "外港碼頭",
+        "eng": "International Ferry Terminal",
+        "dir": false,
+        "term": 2,
+        "total": 2,
+        "fare": "5.0"
       },
       {
         "rt": "98D",
