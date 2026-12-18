@@ -250,11 +250,15 @@ while wait() do
 		--wait(4)
 		--show("rbxassetid://118916168251487","rbxassetid://77892565644706","rbxassetid://137553543977091")
 		--wait(4)
+		--show("rbxassetid://107123039987032","rbxassetid://106754222463435","rbxassetid://137553543977091")
+		--wait(4)
 
 		--elseif script.Parent.Model.Rt.R.Num.Text == "92PZ" then
 		--show("rbxassetid://78123930317198","rbxassetid://124418597242359","rbxassetid://137553543977091")
 		--wait(4)
-
+		--show("rbxassetid://107123039987032","rbxassetid://106754222463435","rbxassetid://137553543977091")
+		--wait(4)
+		
 	elseif script.Parent.Model.Rt.R.Num.Text == "93Y" then
 		show("rbxassetid://122319943877350","rbxassetid://83947526357232","rbxassetid://83256804305554")
 		wait(4)
