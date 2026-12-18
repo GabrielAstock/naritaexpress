@@ -96,21 +96,21 @@
       },
       {
         "rt": "353",
-        "chi": "此路線只於指定日子提供服務",
-        "eng": "This route is only available on specified dates",
+        "chi": "恆域交通館",
+        "eng": "Hanwick Transport Museum",
         "dir": true,
         "term": 1,
         "total": 1,
-        "fare": "0.0"
+        "fare": "21.4"
       },
       {
         "rt": "353",
-        "chi": "此路線只於指定日子提供服務",
-        "eng": "This route is only available on specified dates",
+        "chi": "中環中心",
+        "eng": "Central Point",
         "dir": false,
         "term": 1,
         "total": 1,
-        "fare": "0.0"
+        "fare": "21.4"
       },
       {
         "rt": "594",
