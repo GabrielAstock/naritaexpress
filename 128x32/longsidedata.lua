@@ -124,26 +124,26 @@ while wait() do
 
 		--Hanwick Data
 
-		--elseif script.Parent.Model.Rt.R.Num.Text == "353Y" then
-		--show("rbxassetid://74077391213637","rbxassetid://118508375794675","rbxassetid://70784977111758")
-		--wait(4)
-		--show("rbxassetid://71521297269131","rbxassetid://87104182262799","rbxassetid://70784977111758")
-		--wait(4)
-		--show("rbxassetid://109005961251885","rbxassetid://75545668591478","rbxassetid://70784977111758")
-		--wait(4)
-		--show("rbxassetid://81381675379688","rbxassetid://106904684914504","rbxassetid://70784977111758")
-		--wait(4)
+		elseif script.Parent.Model.Rt.R.Num.Text == "353Y" then
+		show("rbxassetid://74077391213637","rbxassetid://118508375794675","rbxassetid://70784977111758")
+		wait(4)
+		show("rbxassetid://71521297269131","rbxassetid://87104182262799","rbxassetid://70784977111758")
+		wait(4)
+		show("rbxassetid://109005961251885","rbxassetid://75545668591478","rbxassetid://70784977111758")
+		wait(4)
+		show("rbxassetid://81381675379688","rbxassetid://106904684914504","rbxassetid://70784977111758")
+		wait(4)
 
 		
-		--elseif script.Parent.Model.Rt.R.Num.Text == "353Z" then
-		--show("rbxassetid://99753304466427","rbxassetid://140701369472494","rbxassetid://70784977111758")
-		--wait(4)
-		--show("rbxassetid://109005961251885","rbxassetid://75545668591478","rbxassetid://70784977111758")
-		--wait(4)
-		--show("rbxassetid://81381675379688","rbxassetid://106904684914504","rbxassetid://70784977111758")
-		--wait(4)
-		--show("rbxassetid://71521297269131","rbxassetid://87104182262799","rbxassetid://70784977111758")
-		--wait(4)
+		elseif script.Parent.Model.Rt.R.Num.Text == "353Z" then
+		show("rbxassetid://99753304466427","rbxassetid://140701369472494","rbxassetid://70784977111758")
+		wait(4)
+		show("rbxassetid://109005961251885","rbxassetid://75545668591478","rbxassetid://70784977111758")
+		wait(4)
+		show("rbxassetid://81381675379688","rbxassetid://106904684914504","rbxassetid://70784977111758")
+		wait(4)
+		show("rbxassetid://71521297269131","rbxassetid://87104182262799","rbxassetid://70784977111758")
+		wait(4)
 		
 		--elseif script.Parent.Model.Rt.R.Num.Text == "594Y" then
 		--show("rbxassetid://88476211646528","rbxassetid://92491216030515","rbxassetid://80917789786512")
