@@ -202,11 +202,23 @@ while wait() do
 		--wait(4)
 
 		--elseif script.Parent.Model.Rt.R.Num.Text == "92Y" then
-		--show("rbxassetid://84306752612798","rbxassetid://88139064677407","rbxassetid://90421543289155")
+		--show("rbxassetid://129186629738752","rbxassetid://88139064677407","rbxassetid://90421543289155")
+		--wait(4)
+		--show("rbxassetid://76114133522869","rbxassetid://138450410748046","rbxassetid://90421543289155")
+		--wait(4)
+		--show("rbxassetid://71948154560115","rbxassetid://92028055665498","rbxassetid://90421543289155")
+		--wait(4)
+		--show("rbxassetid://108965734053693","rbxassetid://72727889635988","rbxassetid://90421543289155")
 		--wait(4)
 
 		--elseif script.Parent.Model.Rt.R.Num.Text == "92Z" then
 		--show("rbxassetid://127608755210727","rbxassetid://70903293196096","rbxassetid://90421543289155")
+		--wait(4)
+		--show("rbxassetid://76114133522869","rbxassetid://138450410748046","rbxassetid://90421543289155")
+		--wait(4)
+		--show("rbxassetid://71948154560115","rbxassetid://92028055665498","rbxassetid://90421543289155")
+		--wait(4)
+		--show("rbxassetid://108965734053693","rbxassetid://72727889635988","rbxassetid://90421543289155")
 		--wait(4)
 
 		--elseif script.Parent.Model.Rt.R.Num.Text == "92PY" then
