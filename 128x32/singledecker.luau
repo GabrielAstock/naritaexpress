@@ -156,19 +156,19 @@ while wait() do
 		--wait(4)
 		--show("rbxassetid://95562486353330","rbxassetid://128691261156925","rbxassetid://80917789786512")
 		--wait(4)
-
+		
 		--elseif script.Parent.Model.Rt.R.Num.Text == "595Y" then
-		--show("rbxassetid://124495783626034","rbxassetid://72325872452996","rbxassetid://80580271922816")
+		--show("rbxassetid://83118976995769","rbxassetid://87907015923353","rbxassetid://80580271922816")
 		--wait(4)
-		--show("rbxassetid://81423588615698","rbxassetid://138038096838734","rbxassetid://80580271922816")
+		--show("rbxassetid://110081651821052","rbxassetid://70420998565576","rbxassetid://80580271922816")
 		--wait(4)
 
 		--elseif script.Parent.Model.Rt.R.Num.Text == "595Z" then
-		--show("rbxassetid://133357508483678","rbxassetid://126270919162865","rbxassetid://80580271922816")
+		--show("rbxassetid://88157402473262","rbxassetid://136950731156966","rbxassetid://80580271922816")
 		--wait(4)
-		--show("rbxassetid://137447598076334","rbxassetid://110833355805715","rbxassetid://80580271922816")
+		--show("rbxassetid://132580834124919","rbxassetid://125032354487953","rbxassetid://80580271922816")
 		--wait(4)
-		--show("rbxassetid://136509105858114","rbxassetid://102010630905606","rbxassetid://80580271922816")
+		--show("rbxassetid://126296599734989","rbxassetid://137645076418901","rbxassetid://80580271922816")
 		--wait(4)
 
 		--elseif script.Parent.Model.Rt.R.Num.Text == "91Y" then
