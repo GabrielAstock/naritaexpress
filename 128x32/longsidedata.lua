@@ -182,17 +182,17 @@ while wait() do
 		--wait(4)
 		
 		--elseif script.Parent.Model.Rt.R.Num.Text == "595Y" then
-		--show("rbxassetid://94779673970068","rbxassetid://72325872452996","rbxassetid://80580271922816")
+		--show("rbxassetid://92003018492450","rbxassetid://87907015923353","rbxassetid://80580271922816")
 		--wait(4)
-		--show("rbxassetid://78827859256095","rbxassetid://138038096838734","rbxassetid://80580271922816")
+		--show("rbxassetid://113977653920900","rbxassetid://70420998565576","rbxassetid://80580271922816")
 		--wait(4)
 
 		--elseif script.Parent.Model.Rt.R.Num.Text == "595Z" then
-		--show("rbxassetid://120303943913506","rbxassetid://126270919162865","rbxassetid://80580271922816")
+		--show("rbxassetid://132337499119403","rbxassetid://136950731156966","rbxassetid://80580271922816")
 		--wait(4)
-		--show("rbxassetid://96788309561437","rbxassetid://110833355805715","rbxassetid://80580271922816")
+		--show("rbxassetid://136260820226931","rbxassetid://125032354487953","rbxassetid://80580271922816")
 		--wait(4)
-		--show("rbxassetid://74348918733006","rbxassetid://102010630905606","rbxassetid://80580271922816")
+		--show("rbxassetid://140428467581171","rbxassetid://137645076418901","rbxassetid://80580271922816")
 		--wait(4)
 		
 		--elseif script.Parent.Model.Rt.R.Num.Text == "91Y" then
