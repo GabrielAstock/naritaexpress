@@ -9,6 +9,7 @@
       "91",
       "91A",
       "92",
+      "92（假日收費）",
       "92P",
       "93",
       "93A",
@@ -51,6 +52,7 @@
           "91",
           "91A",
           "92",
+          "92（假日收費）",
           "92P",
           "93",
           "93A",
@@ -159,7 +161,7 @@
         "dir": true,
         "term": 1,
         "total": 1,
-        "fare": "0.0"
+        "fare": "6.2"
       },
       {
         "rt": "594",
@@ -168,7 +170,7 @@
         "dir": false,
         "term": 1,
         "total": 1,
-        "fare": "0.0"
+        "fare": "6.2"
       },
       {
         "rt": "595",
@@ -195,7 +197,7 @@
         "dir": true,
         "term": 1,
         "total": 1,
-        "fare": "0.0"
+        "fare": "5.8"
       },
       {
         "rt": "91",
@@ -204,7 +206,7 @@
         "dir": false,
         "term": 1,
         "total": 1,
-        "fare": "0.0"
+        "fare": "5.8"
       },
       {
         "rt": "91A",
@@ -213,7 +215,7 @@
         "dir": true,
         "term": 1,
         "total": 1,
-        "fare": "0.0"
+        "fare": "5.8"
       },
       {
         "rt": "91A",
@@ -222,7 +224,25 @@
         "dir": false,
         "term": 1,
         "total": 1,
-        "fare": "0.0"
+        "fare": "5.8"
+      },
+            {
+        "rt": "92（假日收費）",
+        "chi": "此路線尚未投入服務",
+        "eng": "This route is not available yet",
+        "dir": true,
+        "term": 1,
+        "total": 1,
+        "fare": "8.4"
+      },
+      {
+        "rt": "92（假日收費）",
+        "chi": "此路線尚未投入服務",
+        "eng": "This route is not available yet",
+        "dir": false,
+        "term": 1,
+        "total": 1,
+        "fare": "8.4"
       },
       {
         "rt": "92",
@@ -231,7 +251,7 @@
         "dir": true,
         "term": 1,
         "total": 1,
-        "fare": "0.0"
+        "fare": "6.8"
       },
       {
         "rt": "92",
@@ -240,7 +260,7 @@
         "dir": false,
         "term": 1,
         "total": 1,
-        "fare": "0.0"
+        "fare": "6.8"
       },
       {
         "rt": "92P",
@@ -249,7 +269,7 @@
         "dir": true,
         "term": 1,
         "total": 1,
-        "fare": "0.0"
+        "fare": "2.7"
       },
       {
         "rt": "92P",
@@ -258,7 +278,7 @@
         "dir": false,
         "term": 1,
         "total": 1,
-        "fare": "0.0"
+        "fare": "2.7"
       },
       {
         "rt": "93",
