@@ -192,8 +192,8 @@
       },
       {
         "rt": "91",
-        "chi": "此路線尚未投入服務",
-        "eng": "This route is not available yet",
+        "chi": "湀新灣",
+        "eng": "Crescent Bay",
         "dir": true,
         "term": 1,
         "total": 1,
@@ -201,8 +201,8 @@
       },
       {
         "rt": "91",
-        "chi": "此路線尚未投入服務",
-        "eng": "This route is not available yet",
+        "chi": "科創城創興路",
+        "eng": "Innocity Chong Hing Road",
         "dir": false,
         "term": 1,
         "total": 1,
@@ -210,8 +210,8 @@
       },
       {
         "rt": "91A",
-        "chi": "此路線尚未投入服務",
-        "eng": "This route is not available yet",
+        "chi": "外港碼頭",
+        "eng": "International Ferry Terminal",
         "dir": true,
         "term": 1,
         "total": 1,
@@ -219,8 +219,8 @@
       },
       {
         "rt": "91A",
-        "chi": "此路線尚未投入服務",
-        "eng": "This route is not available yet",
+        "chi": "流水坑",
+        "eng": "Lau Shui Hang",
         "dir": false,
         "term": 1,
         "total": 1,
@@ -228,39 +228,75 @@
       },
      {
         "rt": "92（假日收費）",
-        "chi": "此路線尚未投入服務",
-        "eng": "This route is not available yet",
+        "chi": "花崗郊野公園",
+        "eng": "Fa Kong Country Park",
         "dir": true,
         "term": 1,
-        "total": 1,
+        "total": 2,
         "fare": "8.4"
+      },
+           {
+        "rt": "92（假日收費）",
+        "chi": "花崗郊野公園",
+        "eng": "Fa Kong Country Park",
+        "dir": true,
+        "term": 2,
+        "total": 2,
+        "fare": "5.8"
       },
       {
         "rt": "92（假日收費）",
-        "chi": "此路線尚未投入服務",
-        "eng": "This route is not available yet",
+        "chi": "中環德政圍",
+        "eng": "Central Tak Ching Circuit",
         "dir": false,
         "term": 1,
-        "total": 1,
+        "total": 2,
         "fare": "8.4"
       },
-      {
-        "rt": "92",
-        "chi": "此路線尚未投入服務",
-        "eng": "This route is not available yet",
-        "dir": true,
-        "term": 1,
-        "total": 1,
-        "fare": "6.8"
+            {
+        "rt": "92（假日收費）",
+        "chi": "中環德政圍",
+        "eng": "Central Tak Ching Circuit",
+        "dir": false,
+        "term": 2,
+        "total": 2,
+        "fare": "4.3"
       },
       {
         "rt": "92",
-        "chi": "此路線尚未投入服務",
-        "eng": "This route is not available yet",
+        "chi": "花崗郊野公園",
+        "eng": "Fa Kong Country Park",
+        "dir": true,
+        "term": 1,
+        "total": 2,
+        "fare": "6.8"
+      },
+            {
+        "rt": "92",
+        "chi": "花崗郊野公園",
+        "eng": "Fa Kong Country Park",
+        "dir": true,
+        "term": 2,
+        "total": 2,
+        "fare": "5.0"
+      },
+      {
+        "rt": "92",
+        "chi": "中環德政圍",
+        "eng": "Central Tak Ching Circuit",
         "dir": false,
         "term": 1,
-        "total": 1,
+        "total": 2,
         "fare": "6.8"
+      },
+            {
+        "rt": "92",
+        "chi": "中環德政圍",
+        "eng": "Central Tak Ching Circuit",
+        "dir": false,
+        "term": 2,
+        "total": 2,
+        "fare": "4.3"
       },
       {
         "rt": "92P",
