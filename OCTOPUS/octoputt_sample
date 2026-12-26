@@ -300,8 +300,8 @@
       },
       {
         "rt": "92P",
-        "chi": "此路線尚未投入服務",
-        "eng": "This route is not available yet",
+        "chi": "博林谷鄉立學校",
+        "eng": "Broadleigh Valley Village School",
         "dir": true,
         "term": 1,
         "total": 1,
@@ -309,8 +309,8 @@
       },
       {
         "rt": "92P",
-        "chi": "此路線尚未投入服務",
-        "eng": "This route is not available yet",
+        "chi": "逸華邨",
+        "eng": "Yat Wah Estate",
         "dir": false,
         "term": 1,
         "total": 1,
