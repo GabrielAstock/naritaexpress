@@ -146,13 +146,13 @@ while wait() do
 		--wait(4)
 
 		--elseif script.Parent.Model.Rt.R.Num.Text == "594Y" then
-		--show("rbxassetid://132047536689418","rbxassetid://92491216030515","rbxassetid://80917789786512")
+		--show("rbxassetid://73448715325146","rbxassetid://79729343083708","rbxassetid://80917789786512")
 		--wait(4)
 		--show("rbxassetid://95562486353330","rbxassetid://128691261156925","rbxassetid://80917789786512")
 		--wait(4)
 
 		--elseif script.Parent.Model.Rt.R.Num.Text == "594Z" then
-		--show("rbxassetid://73448715325146","rbxassetid://79729343083708","rbxassetid://80917789786512")
+		--show("rbxassetid://132047536689418","rbxassetid://92491216030515","rbxassetid://80917789786512")
 		--wait(4)
 		--show("rbxassetid://95562486353330","rbxassetid://128691261156925","rbxassetid://80917789786512")
 		--wait(4)
