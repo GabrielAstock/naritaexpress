@@ -170,16 +170,17 @@ while wait() do
 		
 		
 		--elseif script.Parent.Model.Rt.R.Num.Text == "594Y" then
-		--show("rbxassetid://88476211646528","rbxassetid://92491216030515","rbxassetid://80917789786512")
+		--show("rbxassetid://106951974463703","rbxassetid://79729343083708","rbxassetid://80917789786512")
 		--wait(4)
 		--show("rbxassetid://128015105925824","rbxassetid://128691261156925","rbxassetid://80917789786512")
 		--wait(4)
 
 		--elseif script.Parent.Model.Rt.R.Num.Text == "594Z" then
-		--show("rbxassetid://106951974463703","rbxassetid://79729343083708","rbxassetid://80917789786512")
+		--show("rbxassetid://88476211646528","rbxassetid://92491216030515","rbxassetid://80917789786512")
 		--wait(4)
 		--show("rbxassetid://128015105925824","rbxassetid://128691261156925","rbxassetid://80917789786512")
 		--wait(4)
+
 		
 		--elseif script.Parent.Model.Rt.R.Num.Text == "595Y" then
 		--show("rbxassetid://92003018492450","rbxassetid://87907015923353","rbxassetid://80580271922816")
