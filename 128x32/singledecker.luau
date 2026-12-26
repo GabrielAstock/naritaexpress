@@ -117,123 +117,123 @@ while wait() do
 		--wait(4)
 
 		
-		--elseif script.Parent.Model.Rt.R.Num.Text == "353Z" then
+		elseif script.Parent.Model.Rt.R.Num.Text == "353Z" then
 		--show("rbxassetid://99753304466427","rbxassetid://140701369472494","rbxassetid://70784977111758")
-		--wait(4)
+		wait(4)
 		--show("rbxassetid://114252295579909","rbxassetid://75545668591478","rbxassetid://70784977111758")
-		--wait(4)
+		wait(4)
 		--show("rbxassetid://81381675379688","rbxassetid://106904684914504","rbxassetid://70784977111758")
-		--wait(4)
+		wait(4)
 		--show("rbxassetid://89767620195208","rbxassetid://87104182262799","rbxassetid://70784977111758")
-		--wait(4)
+		wait(4)
 
-		--elseif script.Parent.Model.Rt.R.Num.Text == "592Y" then
-		--show("rbxassetid://82354421518253","rbxassetid://76109801815406","rbxassetid://94987036238768")
-		--wait(4)
-		--show("rbxassetid://124696144449302","rbxassetid://111256436575757","rbxassetid://94987036238768")
-		--wait(4)
-		--show("rbxassetid://88558972256668","rbxassetid://70730089779178","rbxassetid://94987036238768")
-		--wait(4)
-		--show("rbxassetid://131290277819253","rbxassetid://78244090270215","rbxassetid://94987036238768")
-		--wait(4)
+		elseif script.Parent.Model.Rt.R.Num.Text == "592Y" then
+		show("rbxassetid://82354421518253","rbxassetid://76109801815406","rbxassetid://94987036238768")
+		wait(4)
+		show("rbxassetid://124696144449302","rbxassetid://111256436575757","rbxassetid://94987036238768")
+		wait(4)
+		show("rbxassetid://88558972256668","rbxassetid://70730089779178","rbxassetid://94987036238768")
+		wait(4)
+		show("rbxassetid://131290277819253","rbxassetid://78244090270215","rbxassetid://94987036238768")
+		wait(4)
 
-		--elseif script.Parent.Model.Rt.R.Num.Text == "592Z" then
-		--show("rbxassetid://123490433119372","rbxassetid://81891923767001","rbxassetid://94987036238768")
-		--wait(4)
-		--show("rbxassetid://88558972256668","rbxassetid://70730089779178","rbxassetid://94987036238768")
-		--wait(4)
-		--show("rbxassetid://131290277819253","rbxassetid://78244090270215","rbxassetid://94987036238768")
-		--wait(4)
+		elseif script.Parent.Model.Rt.R.Num.Text == "592Z" then
+		show("rbxassetid://123490433119372","rbxassetid://81891923767001","rbxassetid://94987036238768")
+		wait(4)
+		show("rbxassetid://88558972256668","rbxassetid://70730089779178","rbxassetid://94987036238768")
+		wait(4)
+		show("rbxassetid://131290277819253","rbxassetid://78244090270215","rbxassetid://94987036238768")
+		wait(4)
 
-		--elseif script.Parent.Model.Rt.R.Num.Text == "594Y" then
-		--show("rbxassetid://73448715325146","rbxassetid://79729343083708","rbxassetid://80917789786512")
-		--wait(4)
-		--show("rbxassetid://95562486353330","rbxassetid://128691261156925","rbxassetid://80917789786512")
-		--wait(4)
+		elseif script.Parent.Model.Rt.R.Num.Text == "594Y" then
+		show("rbxassetid://73448715325146","rbxassetid://79729343083708","rbxassetid://80917789786512")
+		wait(4)
+		show("rbxassetid://95562486353330","rbxassetid://128691261156925","rbxassetid://80917789786512")
+		wait(4)
 
-		--elseif script.Parent.Model.Rt.R.Num.Text == "594Z" then
-		--show("rbxassetid://132047536689418","rbxassetid://92491216030515","rbxassetid://80917789786512")
-		--wait(4)
-		--show("rbxassetid://95562486353330","rbxassetid://128691261156925","rbxassetid://80917789786512")
-		--wait(4)
+		elseif script.Parent.Model.Rt.R.Num.Text == "594Z" then
+		show("rbxassetid://132047536689418","rbxassetid://92491216030515","rbxassetid://80917789786512")
+		wait(4)
+		show("rbxassetid://95562486353330","rbxassetid://128691261156925","rbxassetid://80917789786512")
+		wait(4)
 		
-		--elseif script.Parent.Model.Rt.R.Num.Text == "595Y" then
-		--show("rbxassetid://83118976995769","rbxassetid://87907015923353","rbxassetid://80580271922816")
-		--wait(4)
-		--show("rbxassetid://110081651821052","rbxassetid://70420998565576","rbxassetid://80580271922816")
-		--wait(4)
+		elseif script.Parent.Model.Rt.R.Num.Text == "595Y" then
+		show("rbxassetid://83118976995769","rbxassetid://87907015923353","rbxassetid://80580271922816")
+		wait(4)
+		show("rbxassetid://110081651821052","rbxassetid://70420998565576","rbxassetid://80580271922816")
+		wait(4)
 
-		--elseif script.Parent.Model.Rt.R.Num.Text == "595Z" then
-		--show("rbxassetid://88157402473262","rbxassetid://136950731156966","rbxassetid://80580271922816")
-		--wait(4)
-		--show("rbxassetid://132580834124919","rbxassetid://125032354487953","rbxassetid://80580271922816")
-		--wait(4)
-		--show("rbxassetid://126296599734989","rbxassetid://137645076418901","rbxassetid://80580271922816")
-		--wait(4)
+		elseif script.Parent.Model.Rt.R.Num.Text == "595Z" then
+		show("rbxassetid://88157402473262","rbxassetid://136950731156966","rbxassetid://80580271922816")
+		wait(4)
+		show("rbxassetid://132580834124919","rbxassetid://125032354487953","rbxassetid://80580271922816")
+		wait(4)
+		show("rbxassetid://126296599734989","rbxassetid://137645076418901","rbxassetid://80580271922816")
+		wait(4)
 
-		--elseif script.Parent.Model.Rt.R.Num.Text == "91Y" then
-		--show("rbxassetid://104415574052874","rbxassetid://108708457403490","rbxassetid://131184561442788")
-		--wait(4)
-		--show("rbxassetid://128358981191204","rbxassetid://113226377847131","rbxassetid://131184561442788")
-		--wait(4)
-		--show("rbxassetid://94132770677380","rbxassetid://129097117115895","rbxassetid://131184561442788")
-		--wait(4)
+		elseif script.Parent.Model.Rt.R.Num.Text == "91Y" then
+		show("rbxassetid://104415574052874","rbxassetid://108708457403490","rbxassetid://131184561442788")
+		wait(4)
+		show("rbxassetid://128358981191204","rbxassetid://113226377847131","rbxassetid://131184561442788")
+		wait(4)
+		show("rbxassetid://94132770677380","rbxassetid://129097117115895","rbxassetid://131184561442788")
+		wait(4)
 
-		--elseif script.Parent.Model.Rt.R.Num.Text == "91Z" then
-		--show("rbxassetid://118730411743298","rbxassetid://119388097395222","rbxassetid://131184561442788")
-		--wait(4)
-		--show("rbxassetid://122408752649234","rbxassetid://115296952294103","rbxassetid://131184561442788")
-		--wait(4)
-		--show("rbxassetid://128358981191204","rbxassetid://113226377847131","rbxassetid://131184561442788")
-		--wait(4)
-		--show("rbxassetid://94132770677380","rbxassetid://129097117115895","rbxassetid://131184561442788")
-		--wait(4)
+		elseif script.Parent.Model.Rt.R.Num.Text == "91Z" then
+		show("rbxassetid://118730411743298","rbxassetid://119388097395222","rbxassetid://131184561442788")
+		wait(4)
+		show("rbxassetid://122408752649234","rbxassetid://115296952294103","rbxassetid://131184561442788")
+		wait(4)
+		show("rbxassetid://128358981191204","rbxassetid://113226377847131","rbxassetid://131184561442788")
+		wait(4)
+		show("rbxassetid://94132770677380","rbxassetid://129097117115895","rbxassetid://131184561442788")
+		wait(4)
 
-		--elseif script.Parent.Model.Rt.R.Num.Text == "91AY" then
-		--show("rbxassetid://126259916429021","rbxassetid://104382669981343","rbxassetid://120953821333385")
-		--wait(4)
-		--show("rbxassetid://126307343207949","rbxassetid://106063893190380","rbxassetid://120953821333385")
-		--wait(4)
+		elseif script.Parent.Model.Rt.R.Num.Text == "91AY" then
+		show("rbxassetid://126259916429021","rbxassetid://104382669981343","rbxassetid://120953821333385")
+		wait(4)
+		show("rbxassetid://126307343207949","rbxassetid://106063893190380","rbxassetid://120953821333385")
+		wait(4)
 
-		--elseif script.Parent.Model.Rt.R.Num.Text == "91AZ" then
-		--show("rbxassetid://135405083877880","rbxassetid://75131634309212","rbxassetid://120953821333385")
-		--wait(4)
-		--show("rbxassetid://126307343207949","rbxassetid://106063893190380","rbxassetid://120953821333385")
-		--wait(4)
+		elseif script.Parent.Model.Rt.R.Num.Text == "91AZ" then
+		show("rbxassetid://135405083877880","rbxassetid://75131634309212","rbxassetid://120953821333385")
+		wait(4)
+		show("rbxassetid://126307343207949","rbxassetid://106063893190380","rbxassetid://120953821333385")
+		wait(4)
 
-		--elseif script.Parent.Model.Rt.R.Num.Text == "92Y" then
-		--show("rbxassetid://129186629738752","rbxassetid://88139064677407","rbxassetid://90421543289155")
-		--wait(4)
-		--show("rbxassetid://93885290073405","rbxassetid://138450410748046","rbxassetid://90421543289155")
-		--wait(4)
-		--show("rbxassetid://105069564884055","rbxassetid://92028055665498","rbxassetid://90421543289155")
-		--wait(4)
-		--show("rbxassetid://119962959170795","rbxassetid://72727889635988","rbxassetid://90421543289155")
-		--wait(4)
+		elseif script.Parent.Model.Rt.R.Num.Text == "92Y" then
+		show("rbxassetid://129186629738752","rbxassetid://88139064677407","rbxassetid://90421543289155")
+		wait(4)
+		show("rbxassetid://93885290073405","rbxassetid://138450410748046","rbxassetid://90421543289155")
+		wait(4)
+		show("rbxassetid://105069564884055","rbxassetid://92028055665498","rbxassetid://90421543289155")
+		wait(4)
+		show("rbxassetid://119962959170795","rbxassetid://72727889635988","rbxassetid://90421543289155")
+		wait(4)
 
-		--elseif script.Parent.Model.Rt.R.Num.Text == "92Z" then
-		--show("rbxassetid://127608755210727","rbxassetid://70903293196096","rbxassetid://90421543289155")
-		--wait(4)
-		--show("rbxassetid://93885290073405","rbxassetid://138450410748046","rbxassetid://90421543289155")
-		--wait(4)
-		--show("rbxassetid://105069564884055","rbxassetid://92028055665498","rbxassetid://90421543289155")
-		--wait(4)
-		--show("rbxassetid://119962959170795","rbxassetid://72727889635988","rbxassetid://90421543289155")
-		--wait(4)
+		elseif script.Parent.Model.Rt.R.Num.Text == "92Z" then
+		show("rbxassetid://127608755210727","rbxassetid://70903293196096","rbxassetid://90421543289155")
+		wait(4)
+		show("rbxassetid://93885290073405","rbxassetid://138450410748046","rbxassetid://90421543289155")
+		wait(4)
+		show("rbxassetid://105069564884055","rbxassetid://92028055665498","rbxassetid://90421543289155")
+		wait(4)
+		show("rbxassetid://119962959170795","rbxassetid://72727889635988","rbxassetid://90421543289155")
+		wait(4)
 
-		--elseif script.Parent.Model.Rt.R.Num.Text == "92PY" then
-		--show("rbxassetid://116095575301136","rbxassetid://72327119863556","rbxassetid://137553543977091")
-		--wait(4)
-		--show("rbxassetid://128710624067481","rbxassetid://77892565644706","rbxassetid://137553543977091")
-		--wait(4)
-		--show("rbxassetid://81794238591337","rbxassetid://106754222463435","rbxassetid://137553543977091")
-		--wait(4)
+		elseif script.Parent.Model.Rt.R.Num.Text == "92PY" then
+		show("rbxassetid://116095575301136","rbxassetid://72327119863556","rbxassetid://137553543977091")
+		wait(4)
+		show("rbxassetid://128710624067481","rbxassetid://77892565644706","rbxassetid://137553543977091")
+		wait(4)
+		show("rbxassetid://81794238591337","rbxassetid://106754222463435","rbxassetid://137553543977091")
+		wait(4)
 
-		--elseif script.Parent.Model.Rt.R.Num.Text == "92PZ" then
-		--show("rbxassetid://111871821019768","rbxassetid://124418597242359","rbxassetid://137553543977091")
-		--wait(4)		
-		--show("rbxassetid://81794238591337","rbxassetid://106754222463435","rbxassetid://137553543977091")
-		--wait(4)
+		elseif script.Parent.Model.Rt.R.Num.Text == "92PZ" then
+		show("rbxassetid://111871821019768","rbxassetid://124418597242359","rbxassetid://137553543977091")
+		wait(4)		
+		show("rbxassetid://81794238591337","rbxassetid://106754222463435","rbxassetid://137553543977091")
+		wait(4)
 
 
 		elseif script.Parent.Model.Rt.R.Num.Text == "93Y" then
