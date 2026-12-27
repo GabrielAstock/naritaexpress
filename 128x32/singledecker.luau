@@ -160,7 +160,7 @@ while wait() do
 		elseif script.Parent.Model.Rt.R.Num.Text == "595Y" then
 		show("rbxassetid://71874475531040","rbxassetid://87907015923353","rbxassetid://80580271922816")
 		wait(4)
-		show("rbxassetid://140428467581171","rbxassetid://70420998565576","rbxassetid://80580271922816")
+		show("rbxassetid://104628053986084","rbxassetid://70420998565576","rbxassetid://80580271922816")
 		wait(4)
 
 		elseif script.Parent.Model.Rt.R.Num.Text == "595Z" then
