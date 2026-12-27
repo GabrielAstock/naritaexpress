@@ -233,6 +233,8 @@ while wait() do
 		wait(4)
 		show("rbxassetid://71948154560115","rbxassetid://92028055665498","rbxassetid://90421543289155")
 		wait(4)
+		show("rbxassetid://94405693362208","rbxassetid://88139064677407","rbxassetid://90421543289155")
+		wait(4)
 		show("rbxassetid://108965734053693","rbxassetid://72727889635988","rbxassetid://90421543289155")
 		wait(4)
 		
@@ -242,6 +244,8 @@ while wait() do
 		show("rbxassetid://76114133522869","rbxassetid://138450410748046","rbxassetid://90421543289155")
 		wait(4)
 		show("rbxassetid://71948154560115","rbxassetid://92028055665498","rbxassetid://90421543289155")
+		wait(4)
+		show("rbxassetid://76536046600062","rbxassetid://70903293196096","rbxassetid://90421543289155")
 		wait(4)
 		show("rbxassetid://108965734053693","rbxassetid://72727889635988","rbxassetid://90421543289155")
 		wait(4)
