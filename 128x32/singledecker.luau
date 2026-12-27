@@ -226,13 +226,13 @@ while wait() do
 		wait(4)
 		show("rbxassetid://128710624067481","rbxassetid://77892565644706","rbxassetid://137553543977091")
 		wait(4)
-		show("rbxassetid://81794238591337","rbxassetid://106754222463435","rbxassetid://137553543977091")
+		show("rbxassetid://137604262187870","rbxassetid://133049090409327","rbxassetid://137553543977091")
 		wait(4)
 
 		elseif script.Parent.Model.Rt.R.Num.Text == "92PZ" then
 		show("rbxassetid://111871821019768","rbxassetid://124418597242359","rbxassetid://137553543977091")
 		wait(4)		
-		show("rbxassetid://81794238591337","rbxassetid://106754222463435","rbxassetid://137553543977091")
+		show("rbxassetid://137604262187870","rbxassetid://133049090409327","rbxassetid://137553543977091")
 		wait(4)
 
 
