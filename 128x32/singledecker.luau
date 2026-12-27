@@ -174,9 +174,9 @@ while wait() do
 		elseif script.Parent.Model.Rt.R.Num.Text == "91Y" then
 		show("rbxassetid://104415574052874","rbxassetid://108708457403490","rbxassetid://131184561442788")
 		wait(4)
-		show("rbxassetid://128358981191204","rbxassetid://113226377847131","rbxassetid://131184561442788")
+		show("rbxassetid://79092456838466","rbxassetid://113226377847131","rbxassetid://131184561442788")
 		wait(4)
-		show("rbxassetid://94132770677380","rbxassetid://129097117115895","rbxassetid://131184561442788")
+		show("rbxassetid://86384246965070","rbxassetid://129097117115895","rbxassetid://131184561442788")
 		wait(4)
 
 		elseif script.Parent.Model.Rt.R.Num.Text == "91Z" then
@@ -184,9 +184,9 @@ while wait() do
 		wait(4)
 		show("rbxassetid://122408752649234","rbxassetid://115296952294103","rbxassetid://131184561442788")
 		wait(4)
-		show("rbxassetid://128358981191204","rbxassetid://113226377847131","rbxassetid://131184561442788")
+		show("rbxassetid://79092456838466","rbxassetid://113226377847131","rbxassetid://131184561442788")
 		wait(4)
-		show("rbxassetid://94132770677380","rbxassetid://129097117115895","rbxassetid://131184561442788")
+		show("rbxassetid://86384246965070","rbxassetid://129097117115895","rbxassetid://131184561442788")
 		wait(4)
 
 		elseif script.Parent.Model.Rt.R.Num.Text == "91AY" then
