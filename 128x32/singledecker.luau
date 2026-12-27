@@ -158,17 +158,17 @@ while wait() do
 		wait(4)
 		
 		elseif script.Parent.Model.Rt.R.Num.Text == "595Y" then
-		show("rbxassetid://83118976995769","rbxassetid://87907015923353","rbxassetid://80580271922816")
+		show("rbxassetid://94338693914980","rbxassetid://87907015923353","rbxassetid://80580271922816")
 		wait(4)
-		show("rbxassetid://110081651821052","rbxassetid://70420998565576","rbxassetid://80580271922816")
+		show("rbxassetid://140428467581171","rbxassetid://70420998565576","rbxassetid://80580271922816")
 		wait(4)
 
 		elseif script.Parent.Model.Rt.R.Num.Text == "595Z" then
-		show("rbxassetid://88157402473262","rbxassetid://136950731156966","rbxassetid://80580271922816")
+		show("rbxassetid://71874475531040","rbxassetid://136950731156966","rbxassetid://80580271922816")
 		wait(4)
-		show("rbxassetid://132580834124919","rbxassetid://125032354487953","rbxassetid://80580271922816")
+		show("rbxassetid://104628053986084","rbxassetid://125032354487953","rbxassetid://80580271922816")
 		wait(4)
-		show("rbxassetid://126296599734989","rbxassetid://137645076418901","rbxassetid://80580271922816")
+		show("rbxassetid://114090461663203","rbxassetid://137645076418901","rbxassetid://80580271922816")
 		wait(4)
 
 		elseif script.Parent.Model.Rt.R.Num.Text == "91Y" then
