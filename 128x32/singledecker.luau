@@ -250,7 +250,7 @@ while wait() do
 		wait(4)
 		show("rbxassetid://105069564884055","rbxassetid://92028055665498","rbxassetid://90421543289155")
 		wait(4)
-		show("rbxassetid://129186629738752","rbxassetid://88139064677407","rbxassetid://90421543289155")
+		show("rbxassetid://81570345978084","rbxassetid://88139064677407","rbxassetid://90421543289155")
 		wait(4)
 		show("rbxassetid://103996175951411","rbxassetid://87065395286253","rbxassetid://90421543289155")
 		wait(4)
