@@ -156,11 +156,19 @@ while wait() do
 		elseif script.Parent.Model.Rt.R.Num.Text == "594Y" then
 		show("rbxassetid://73448715325146","rbxassetid://79729343083708","rbxassetid://80917789786512")
 		wait(4)
+		show("rbxassetid://112533711407635","rbxassetid://128743903006076","rbxassetid://80917789786512")
+		wait(4)
+		show("rbxassetid://136071843632155","rbxassetid://101070989825896","rbxassetid://80917789786512")
+		wait(4)
 		show("rbxassetid://95562486353330","rbxassetid://128691261156925","rbxassetid://80917789786512")
 		wait(4)
 
 		elseif script.Parent.Model.Rt.R.Num.Text == "594Z" then
 		show("rbxassetid://132047536689418","rbxassetid://92491216030515","rbxassetid://80917789786512")
+		wait(4)
+		show("rbxassetid://112533711407635","rbxassetid://128743903006076","rbxassetid://80917789786512")
+		wait(4)
+		show("rbxassetid://136071843632155","rbxassetid://101070989825896","rbxassetid://80917789786512")
 		wait(4)
 		show("rbxassetid://104628053986084","rbxassetid://128691261156925","rbxassetid://80917789786512")
 		wait(4)
@@ -168,11 +176,19 @@ while wait() do
 		elseif script.Parent.Model.Rt.R.Num.Text == "595Y" then
 		show("rbxassetid://71874475531040","rbxassetid://87907015923353","rbxassetid://80580271922816")
 		wait(4)
+		show("rbxassetid://85304104949927","rbxassetid://122199745276713","rbxassetid://80580271922816")
+		wait(4)
+		show("rbxassetid://85249092912096","rbxassetid://93671335147115","rbxassetid://80580271922816")
+		wait(4)
 		show("rbxassetid://104628053986084","rbxassetid://70420998565576","rbxassetid://80580271922816")
 		wait(4)
 
 		elseif script.Parent.Model.Rt.R.Num.Text == "595Z" then
 		show("rbxassetid://94338693914980","rbxassetid://136950731156966","rbxassetid://80580271922816")
+		wait(4)
+		show("rbxassetid://85304104949927","rbxassetid://122199745276713","rbxassetid://80580271922816")
+		wait(4)
+		show("rbxassetid://85249092912096","rbxassetid://93671335147115","rbxassetid://80580271922816")
 		wait(4)
 		show("rbxassetid://114090461663203","rbxassetid://125032354487953","rbxassetid://80580271922816")
 		wait(4)
