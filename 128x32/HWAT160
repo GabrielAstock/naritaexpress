@@ -328,9 +328,7 @@ while wait() do
 elseif script.Parent.Model.Rt.R.Num.Text == "" then
 		show("rbxassetid://127107973794742","rbxassetid://130956974301552","rbxassetid://134905075294953")
 		wait(4)
-		show("rbxassetid://123206774863882","rbxassetid://94716402394671","rbxassetid://134905075294953")
-		wait(4)
-		show("rbxassetid://132971516586660","rbxassetid://132971516586660","rbxassetid://102326673073314")
+		show("rbxassetid://123206774863882","rbxassetid://94716402394671","rbxassetid://13490507529
 		wait(4)
 
     else show("","","")
