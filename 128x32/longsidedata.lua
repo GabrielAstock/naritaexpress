@@ -641,7 +641,9 @@ while wait() do
 		wait(4)
 		
 	--elseif script.Parent.Model.Rt.R.Num.Text == "B1Y" then
-		--show("rbxassetid://81239567256589","rbxassetid://70852367069345","rbxassetid://97821441322668")
+		--show("rbxassetid://122531977831572","rbxassetid://70852367069345","rbxassetid://97821441322668")
+		--wait(4)
+		--show("rbxassetid://108063533107764","rbxassetid://70852367069345","rbxassetid://97821441322668")
 		--wait(4)
 		--show("rbxassetid://91927214233789","rbxassetid://97741581126020","rbxassetid://97821441322668")
 		--wait(4)
