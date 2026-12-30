@@ -254,8 +254,6 @@ while wait() do
 		wait(4)
 		show("rbxassetid://103996175951411","rbxassetid://87065395286253","rbxassetid://90421543289155")
 		wait(4)
-		show("rbxassetid://119962959170795","rbxassetid://72727889635988","rbxassetid://90421543289155")
-		wait(4)
 
 		elseif script.Parent.Model.Rt.R.Num.Text == "92Z" then
 		show("rbxassetid://127608755210727","rbxassetid://70903293196096","rbxassetid://90421543289155")
@@ -269,8 +267,6 @@ while wait() do
 		show("rbxassetid://127608755210727","rbxassetid://70903293196096","rbxassetid://90421543289155")
 		wait(4)
 		show("rbxassetid://103996175951411","rbxassetid://87065395286253","rbxassetid://90421543289155")
-		wait(4)
-		show("rbxassetid://119962959170795","rbxassetid://72727889635988","rbxassetid://90421543289155")
 		wait(4)
 
 		elseif script.Parent.Model.Rt.R.Num.Text == "92PY" then
